@@ -1,6 +1,6 @@
 import {requestJSON,copyText} from './api-client.js';
 // BEGIN SELA RELEASE
-const SELA_RELEASE={"version":"1.9.0","release":"sela-1.9.0-combined-meaning-context"};
+const SELA_RELEASE={"version":"1.10.0","release":"sela-1.10.0-daily-study-card"};
 // END SELA RELEASE
 const BOOK_NAMES_RO={"Genesis": "Geneza", "Exodus": "Exodul", "Leviticus": "Leviticul", "Numbers": "Numeri", "Deuteronomy": "Deuteronomul", "Joshua": "Iosua", "Judges": "Judecători", "Ruth": "Rut", "1 Samuel": "1 Samuel", "2 Samuel": "2 Samuel", "1 Kings": "1 Împărați", "2 Kings": "2 Împărați", "1 Chronicles": "1 Cronici", "2 Chronicles": "2 Cronici", "Ezra": "Ezra", "Nehemiah": "Neemia", "Esther": "Estera", "Job": "Iov", "Psalms": "Psalmii", "Proverbs": "Proverbe", "Ecclesiastes": "Eclesiastul", "Song of Solomon": "Cântarea Cântărilor", "Isaiah": "Isaia", "Jeremiah": "Ieremia", "Lamentations": "Plângerile lui Ieremia", "Ezekiel": "Ezechiel", "Daniel": "Daniel", "Hosea": "Osea", "Joel": "Ioel", "Amos": "Amos", "Obadiah": "Obadia", "Jonah": "Iona", "Micah": "Mica", "Nahum": "Naum", "Habakkuk": "Habacuc", "Zephaniah": "Țefania", "Haggai": "Hagai", "Zechariah": "Zaharia", "Malachi": "Maleahi", "Matthew": "Matei", "Mark": "Marcu", "Luke": "Luca", "John": "Ioan", "Acts": "Faptele Apostolilor", "Romans": "Romani", "1 Corinthians": "1 Corinteni", "2 Corinthians": "2 Corinteni", "Galatians": "Galateni", "Ephesians": "Efeseni", "Philippians": "Filipeni", "Colossians": "Coloseni", "1 Thessalonians": "1 Tesaloniceni", "2 Thessalonians": "2 Tesaloniceni", "1 Timothy": "1 Timotei", "2 Timothy": "2 Timotei", "Titus": "Tit", "Philemon": "Filimon", "Hebrews": "Evrei", "James": "Iacov", "1 Peter": "1 Petru", "2 Peter": "2 Petru", "1 John": "1 Ioan", "2 John": "2 Ioan", "3 John": "3 Ioan", "Jude": "Iuda", "Revelation": "Apocalipsa"};
 const ROMANIAN={"SELA — Scripture, deeply understood": "SELA — Scriptura, înțeleasă în profunzime", "SCRIPTURE & STUDY": "SCRIPTURĂ ȘI STUDIU", "YOUR SPACE": "SPAȚIUL TĂU", "Read Scripture": "Citește Scriptura", "Highlights & notes": "Evidențieri și notițe", "Search the Bible": "Caută în Biblie", "THE BIBLE": "BIBLIA", "A deeper kind of reading": "O lectură mai profundă", "Original words. Timeless context.": "Cuvinte originale. Context pentru toate timpurile.", "A QUIET MOMENT WITH THE WORD": "UN MOMENT DE LINIȘTE CU SCRIPTURA", "SCRIPTURE READING": "LECTURA SCRIPTURII", "The promise of His coming": "Promisiunea venirii Sale", "CH.": "CAP.", "Go beyond the translation": "Descoperă dincolo de traducere", "Tap any verse to uncover its original language, historical setting, and deeper meaning.": "Atinge un verset pentru a descoperi textul original, cadrul istoric și sensul său profund.", "THE WORD": "CUVÂNTUL", "Opening Scripture…": "Se deschide Scriptura…", "Read slowly. Discover deeply. Let the words dwell.": "Citește încet. Descoperă în profunzime. Lasă cuvintele să prindă rădăcini.", "YOUR COLLECTION": "COLECȚIA TA", "Saved": "Salvate", "Scripture": "Scriptura", "The verses that have spoken to you, gathered in one place.": "Versetele care ți-au vorbit, adunate într-un singur loc.", "EXPLORE THE WORD": "EXPLOREAZĂ SCRIPTURA", "Find a": "Găsește un", "passage": "pasaj", "Keyword searches use WEB. References like “2 Peter 3:10” open your selected reading translation.": "Căutarea folosește versiunea selectată. Poți introduce o trimitere precum „Ioan 3:16”.", "Search": "Caută", "Try: John 3:16 · Psalm 23 · covenant · peace": "Încearcă: Ioan 3:16 · Psalmii 23 · legământ · pace", "DIG DEEPER": "APROFUNDEAZĂ", "Verse": "Studiul", "study": "versetului", "Every word has a story.": "Fiecare cuvânt are o poveste.", "Select a verse in the reading pane to see the original Greek, Hebrew or Aramaic, word meanings, and historical context.": "Selectează un verset pentru a vedea textul original grecesc, ebraic sau aramaic, sensurile cuvintelor și contextul istoric.", "01   Read": "01   Citește", "02   Select": "02   Selectează", "03   Discover": "03   Descoperă", "MARK THIS VERSE": "EVIDENȚIAZĂ VERSETUL", "Copy": "Copiază", "Original text": "Textul original", "Meaning & context": "Sens și context", "My notes": "Notițele mele", "Greek original": "Originalul grecesc", "Hebrew original": "Originalul ebraic", "Aramaic original": "Originalul aramaic", "Hebrew / Aramaic original": "Originalul ebraic / aramaic", "Loading original text…": "Se încarcă textul original…", "Personal reflection": "Reflecție personală", "Your thoughts are saved privately in this browser.": "Gândurile tale sunt salvate doar pe acest dispozitiv.", "Notes save automatically.": "Notițele se salvează automat.", "Word study uses Greek/Hebrew/Aramaic sources. AI commentary uses WEB and those sources, independently of your reading translation.": "Analiza folosește textul original grecesc, ebraic sau aramaic. Glosările și studiul sunt generate direct în română; textul NTR nu este trimis serviciului AI.", "Read": "Citește", "Study": "Studiu", "Find a book…": "Găsește o carte…", "Filter Bible books": "Filtrează cărțile Bibliei", "Bible books": "Cărțile Bibliei", "Main navigation": "Navigare principală", "Mobile navigation": "Navigare mobilă", "Open menu": "Deschide meniul", "Search Bible": "Caută în Biblie", "Change text size": "Schimbă mărimea textului", "Previous chapter": "Capitolul anterior", "Next chapter": "Capitolul următor", "Book": "Cartea", "Chapter": "Capitolul", "Bible translation": "Traducerea Bibliei", "Search Scripture": "Caută în Scriptură", "Search for a word or reference…": "Caută un cuvânt sau o trimitere…", "What is God teaching you through this verse? Write a reflection, question, or prayer…": "Ce te învață Dumnezeu prin acest verset? Scrie o reflecție, o întrebare sau o rugăciune…", "No books found.": "Nu s-au găsit cărți.", "OLD TESTAMENT": "VECHIUL TESTAMENT", "NEW TESTAMENT": "NOUL TESTAMENT", "Read • reflect • understand": "Citește • reflectează • înțelege", "No verses available for this chapter.": "Nu sunt disponibile versete pentru acest capitol.", "Study this verse": "Studiază acest verset", "Your collection begins with a single verse.": "Colecția ta începe cu un singur verset.", "Highlight or write a note while you read.": "Evidențiază un verset sau scrie o notiță în timp ce citești.", "Tap to open this passage.": "Atinge pentru a deschide pasajul.", "Verse not available in this passage preview": "Versetul nu este disponibil în acest pasaj.", "Loading original text and word definitions…": "Se încarcă textul original și sensurile cuvintelor…", "Original-language data is currently unavailable.": "Datele textului original nu sunt disponibile acum.", "Please check your connection and retry by reselecting the verse.": "Verifică conexiunea și selectează din nou versetul.", "Lexical gloss unavailable": "Glosare lexicală indisponibilă", "parts:": "componente:", "Tap any word for its lexicon details.": "Atinge un cuvânt pentru detalii lexicale.", "No morphological tags were returned for this verse.": "Sursa nu a furnizat analiza morfologică pentru acest verset.", "Text and lexical data:": "Text și date lexicale:", "Different manuscript editions may have variant readings.": "Edițiile manuscriselor pot avea variante textuale.", "A full lexicon definition is unavailable for this token.": "Definiția lexicală completă nu este disponibilă pentru acest cuvânt.", "Not available": "Indisponibil", "Explore the original meaning": "Explorează sensul original", "Add AI-powered historical context": "Adaugă context istoric cu AI", "Generate a careful explanation of this verse, including literal translation, literary and first-century context, different interpretations, and cross-references.": "Generează în română explicația versetului, traducerea literală din original, contextul literar și istoric, interpretări și trimiteri biblice.", "The word-by-word original text is available from the Scripture source. To generate in-depth context for any passage, add your OpenAI API key to the server environment.": "Textul original este disponibil din sursa biblică. Glosările românești și explicațiile necesită activarea serviciului AI pe server.", "Generate verse study": "Generează studiul versetului", "See README.md for optional AI setup.": "Activează serviciul de studiu pe server.", "Included example commentary · not an AI-generated manuscript analysis": "Comentariu exemplificativ inclus", "AI-generated study · verify interpretive claims with trusted commentaries.": "Studiu generat cu AI · verifică interpretările în comentarii de încredere.", "A direct translation": "O traducere literală din original", "What the author is saying": "Ce spune autorul", "Key expressions": "Expresii-cheie", "Historical setting": "Cadrul istoric", "Literary context": "Contextul literar", "Interpretations & nuances": "Interpretări și nuanțe", "Connected Scripture": "Trimiteri biblice", "Reflect & apply": "Reflectează și aplică", "Textual / translation notes": "Observații textuale și de traducere", "Regenerate explanation": "Regenerează explicația", "Generate fuller explanation": "Generează o explicație detaliată", "Lexicon glosses are not automatically a complete contextual translation. AI commentary may contain mistakes and should be checked against the text and reputable biblical scholarship.": "Glosările lexicale nu reprezintă automat o traducere contextuală completă. Comentariul AI poate conține erori; verifică-l în text și în lucrări biblice de încredere.", "Add an API key on the server to enable AI studies": "Activează serviciul AI pe server pentru studii.", "Creating study…": "Se generează studiul…", "Study ready": "Studiul este gata", "Try again": "Reîncearcă", "Enter a reference or a word": "Introdu o trimitere sau un cuvânt", "Searching Scripture…": "Se caută în Scriptură…", "matching verses in": "versete găsite în", "(showing first results)": "(primele rezultate)", "No verses found. Try another phrase.": "Nu s-au găsit versete. Încearcă altă expresie.", "Unknown": "Necunoscut", "Open verse": "Deschide versetul", "Highlight removed": "Evidențiere eliminată", "Verse highlighted": "Verset evidențiat", "Verse copied": "Verset copiat", "Clipboard requires a secure connection": "Copierea necesită o conexiune securizată", "Saved on this device ✓": "Salvat pe acest dispozitiv ✓", "Select a verse to begin studying": "Selectează un verset pentru a începe studiul", "Browser storage is unavailable": "Stocarea locală nu este disponibilă", "Study unavailable": "Studiul nu este disponibil", "Unable to load": "Nu se poate încărca", "Please try again or choose another translation.": "Reîncearcă sau alege altă traducere.", "Verse text:": "Mărimea textului:", "unavailable": "indisponibil", "An error occurred. Check your connection and try again.": "Serviciul nu este disponibil momentan. Verifică conexiunea și reîncearcă.", "The study server took too long to respond. Please try again.": "Serverul de studiu nu a răspuns la timp. Reîncearcă.", "Highlight color": "Culoarea evidențierii", "Remove highlight": "Elimină evidențierea", "Honey": "Auriu", "Sage": "Verde", "Lavender": "Lavandă", "Rose": "Roz", "Close study": "Închide studiul", "Dismiss": "Închide", "Search by reference or keyword": "Caută după trimitere sau cuvânt", "Search uses the selected translation. References such as “John 3:16” open that passage.": "Căutarea folosește versiunea selectată. O trimitere precum „Ioan 3:16” deschide pasajul.", "Dismiss tip": "Închide sugestia", "Verse, reference, or phrase…": "Verset, trimitere sau expresie…", "Verse study panel": "Panoul de studiu al versetului", "Highlight colors": "Culorile evidențierii", "Highlight gold": "Evidențiază cu auriu", "Gold": "Auriu", "Highlight green": "Evidențiază cu verde", "Green": "Verde", "Highlight lavender": "Evidențiază cu lavandă", "Highlight pink": "Evidențiază cu roz", "Pink": "Roz", "Copy verse": "Copiază versetul", "Study sections": "Secțiunile studiului", "Source": "Sursa"};
@@ -1193,270 +1193,350 @@ function loadStudyJournal(saved,{anchor,journeys={},completed={}}={}){
 }
 
 // Embedded into both readers by scripts/build-daily.mjs; no new runtime import.
-const DAILY_LABELS={
-  'Verse of the day':'Versetul zilei',
-  'A daily path of spiritual growth':'Un parcurs zilnic de creștere spirituală',
-  'Today’s focus':'Tema de astăzi','Reflect':'Reflectează','Practice today':'Aplică astăzi',
-  'Build on what you learned':'Continuă ceea ce ai învățat',
-  'Explore the connections':'Explorează legăturile',
-  'Previous lesson':'Lecția precedentă','Read & study':'Citește și studiază',
-  'Read in context':'Citește în context','Write a reflection':'Scrie o reflecție',
-  'Mark reflected':'Marchează ca reflectat','Reflected today ✓':'Ai reflectat astăzi ✓',
-  'Show today’s prompt':'Arată îndemnul de astăzi','Later today':'Mai târziu astăzi',
-  'Open this prompt each day':'Deschide acest îndemn în fiecare zi',
-  'Loading today’s verse…':'Se încarcă versetul de astăzi…',
-  'Today’s verse could not be loaded in this translation. Retry or choose another translation.':'Versetul de astăzi nu a putut fi încărcat în această traducere. Reîncearcă sau alege altă traducere.',
-  'Try again':'Reîncearcă','Day':'Ziua','of':'din','Cycle':'Ciclul',
-  'Weekly themes':'Temele săptămânale','Today':'Astăzi'
-};
-Object.assign(DAILY_LABELS,{
-  'Read':'Citește','Word study':'Studiul cuvintelor','Meaning':'Înțeles','Reflection':'Reflecție','Practice':'Aplicare',
-  'Begin daily study':'Începe studiul zilnic','Resume daily study':'Continuă studiul zilnic','Review today’s study':'Recapitulează studiul de astăzi',
-  'Back':'Înapoi','Continue':'Continuă','Continue daily study':'Continuă studiul zilnic',
-  'Finish today’s study':'Încheie studiul de astăzi','Study completed ✓':'Studiu încheiat ✓',
-  'Read slowly. What does the verse actually say? Notice the speaker, repeated words and the surrounding passage.':'Citește încet. Ce spune versetul? Observă cine vorbește, cuvintele repetate și pasajul din jur.',
-  'Explore the original words':'Explorează cuvintele originale',
-  'Choose one Greek, Hebrew or Aramaic word. Compare its meaning with its use in this sentence; a dictionary gloss alone does not determine the verse’s meaning.':'Alege un cuvânt grecesc, ebraic sau aramaic. Compară sensul lui cu folosirea în această propoziție; o glosare de dicționar nu stabilește singură înțelesul versetului.',
-  'Understand the author’s message':'Înțelege mesajul autorului',
-  'Read the historical and literary context. What was the author communicating to the first readers? Explore the linked passages before applying the verse.':'Citește contextul istoric și literar. Ce le transmitea autorul primilor cititori? Explorează pasajele conexe înainte de a aplica versetul.',
-  'Open meaning & context':'Deschide înțelesul și contextul',
-  'Generate a verse study there if you want a fuller explanation.':'Generează acolo un studiu al versetului dacă dorești o explicație mai detaliată.',
-  'In your own words, what have you learned about God, yourself or your response?':'Cu propriile cuvinte, ce ai învățat despre Dumnezeu, despre tine sau despre răspunsul tău?',
-  'Your reflection':'Reflecția ta','My next step':'Următorul meu pas',
-  'What will you do, and when will you do it?':'Ce vei face și când vei face acel lucru?',
-  'Use today’s suggestion':'Folosește sugestia de astăzi',
-  'Choose a concrete action before finishing.':'Alege o acțiune concretă înainte de a încheia.',
-  'Saved on this device':'Salvat pe acest dispozitiv','Daily study steps':'Etapele studiului zilnic',
-  'You can revisit each step. Your place and practice plan are saved on this device.':'Poți reveni la fiecare etapă. Locul tău și planul de aplicare sunt salvate pe acest dispozitiv.'
-});
-const dt=label=>uiLanguage()==='ro'?(DAILY_LABELS[label]||label):label;
-const dailyText=value=>value[uiLanguage()]||value.en;
-Object.assign(DAILY_LABELS,{
-  'Study journal':'Jurnal de studiu','Close journal':'Închide jurnalul','Study cycle':'Ciclul de studiu',
-  'Close verse of the day':'Închide versetul zilei',
-  'Resume where I left off':'Continuă de unde am rămas','Continue my path':'Continuă parcursul meu',
-  'Finish this study':'Încheie acest studiu','Completed':'Încheiat','In progress':'În desfășurare','Not started':'Neînceput',
-  'Earlier record':'Înregistrare anterioară','Started':'Început','Last edited':'Ultima modificare',
-  'No reflection yet.':'Nu există încă o reflecție.','No practice response yet.':'Nu există încă un răspuns de aplicare.',
-  'Review this study':'Recapitulează acest studiu','Open this study':'Deschide acest studiu',
-  'Existing verse note (undated)':'Notiță existentă la verset (fără dată)',
-  'Existing verse notes (undated)':'Notițe existente la versete (fără dată)','Open verse notes':'Deschide notițele versetului',
-  'Progress follows lessons, not calendar days. Complete more than one lesson whenever you want.':'Progresul urmează lecțiile, nu zilele calendaristice. Poți încheia mai multe lecții când dorești.',
-  'Older reflections were saved by verse. Their dates cannot be reconstructed. Earlier records removed by the old history limit cannot be recovered.':'Reflecțiile mai vechi au fost salvate pe verset. Datele lor nu pot fi reconstituite. Înregistrările eliminate de vechea limită a istoricului nu pot fi recuperate.',
-  'Loading this lesson’s verse…':'Se încarcă versetul acestei lecții…',
-  'This verse could not be loaded. Retry or choose another translation.':'Acest verset nu a putut fi încărcat. Reîncearcă sau alege altă traducere.',
-  'Not saved. Keep this app open and copy your writing.':'Nu s-a salvat. Păstrează aplicația deschisă și copiază textul scris.',
-  
-});
-let dailyState=null;
 
-// The full card's page-session visibility is separate from prompt expansion,
-// saved daily preferences and lesson progress. Every new page starts visible.
+const DAILY_CALENDAR_ID='spiritual-growth-calendar-v1';
+const DAILY_CALENDAR_KEY='sela.dailyCalendar.v1';
+// Reuse authored references, not generated quotations or yesterday/week prompts.
+const DAILY_COLLECTION=(()=>{
+ const pool=new Map(),titles=new Map(DAILY_PLAN.map(entry=>[entry.reference,entry.title]));
+ DAILY_PLAN.forEach((entry,index)=>{
+  for(const reference of [entry.reference,...entry.links.map(link=>link.reference)])if(!pool.has(reference))pool.set(reference,{reference,title:titles.get(reference)||DAILY_THEMES[Math.floor(index/7)],theme:DAILY_THEMES[Math.floor(index/7)],links:[entry.reference,...entry.links.map(link=>link.reference)].filter(ref=>ref!==reference)});
+ });
+ return [...pool.values()];
+})();
+// Non-security shuffle: stable across reloads, editions, time zones and devices
+// for a given local calendar label. No repeats until the collection cycles.
+const dailyOrder=(()=>{
+ const result=DAILY_COLLECTION.map((_,i)=>i);let seed=11002026;
+ for(let i=result.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[result[i],result[j]]=[result[j],result[i]];}
+ return result;
+})();
+function calendarSelection(date=dailyDateKey()){
+ const number=dailyDayNumber(date);if(!Number.isFinite(number))throw new Error('Invalid daily calendar date.');
+ const slot=((number%dailyOrder.length)+dailyOrder.length)%dailyOrder.length;
+ return {date,...DAILY_COLLECTION[dailyOrder[slot]]};
+}
+function validDailyReference(reference){return DAILY_COLLECTION.some(entry=>entry.reference===reference);}
+function loadDailyCalendar(saved){
+ const journal={schema:1,scheduleId:DAILY_CALENDAR_ID,entries:{}};
+ if(saved===null||saved===undefined)return {journal,blocked:false};
+ if(!saved||saved.schema!==1||saved.scheduleId!==DAILY_CALENDAR_ID||!saved.entries||typeof saved.entries!=='object'||Array.isArray(saved.entries))return {journal,blocked:true};
+ for(const [date,value]of Object.entries(saved.entries)){
+  if(!Number.isFinite(dailyDayNumber(date))||!value||value.date!==date||!validDailyReference(value.reference)||typeof value.response!=='string')return {journal,blocked:true};
+  journal.entries[date]={...value,step:Math.max(0,Math.min(3,Math.trunc(Number(value.step))||0)),reached:Math.max(0,Math.min(3,Math.trunc(Number(value.reached))||0))};
+ }
+ return {journal,blocked:false};
+}
+function calendarEntry(journal,date,create=false){
+ if(!Number.isFinite(dailyDayNumber(date)))return null;
+ if(!journal.entries[date]&&create)journal.entries[date]={date,reference:calendarSelection(date).reference,step:0,reached:0,response:''};
+ return journal.entries[date]||null;
+}
+
+// Standalone daily-card controller. It shares APIs and saved study records, not
+// the ordinary reader's selection, DOM IDs, pending requests or conversation.
+function createDailyStudy(options){
+ const {root,api,chapter,settings,readStudy,writeStudy,readBackground,writeBackground,saveAnswer,translate:t,referenceLabel:label,parseReference,evidenceHTML}=options;
+ const e=value=>String(value??'').replace(/[&<>"']/gu,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const sessions=new Map(),requests=new Map();let current=null,primary=null,scope='',serial=0,view='read',enabled=true;
+ const refText=r=>`${r.book} ${r.chapter}${r.verse?':'+r.verse+(r.endVerse>r.verse?'-'+r.endVerse:''):''}`;
+ const key=r=>scope+':'+settings().translation+':'+refText(r);
+ const core=study=>{const {backgroundStudy,...data}=study;return data;};
+ function abort(){for(const controller of requests.values())controller.abort();requests.clear();if(current){current.busy=false;current.backgroundBusy=false;current.chatBusy=false;current.wordBusy=false;current.readingBusy=false;current.originalBusy=false;}}
+ function controller(name){requests.get(name)?.abort();const c=new AbortController();requests.set(name,c);return c;}
+ function valid(context,c,stamp){return enabled&&current===context&&!c.signal.aborted&&stamp===serial;}
+ function post(path,body,c){return api(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:c.signal});}
+ function body(context){return {...context.ref,translation:context.translation};}
+ function stage(name){return root.querySelector(`[data-daily-inline="${name}"]`);}
+ function setup(){
+  root.innerHTML=`<div class="daily-inline-heading"><strong data-daily-inline="reference"></strong><button type="button" class="daily-text-button" data-daily-action="home">${e(t('Return to daily verse'))}</button></div><section data-daily-inline="read"></section><section data-daily-inline="words" class="hidden"></section><section data-daily-inline="meaning" class="hidden"></section><div data-daily-inline="notice" role="status"></div>`;
+ }
+ function show(){if(!current)return;stage('reference').textContent=label(refText(current.ref));root.querySelector('[data-daily-action="home"]').classList.toggle('hidden',refText(current.ref)===refText(primary));for(const name of ['read','words','meaning'])stage(name).classList.toggle('hidden',name!==view);}
+ function renderRead(){
+  const c=current,start=c?.ref.verse||1,end=c?.ref.endVerse||c?.ref.verse,rows=(c?.reading?.verses||[]).filter(v=>!c.ref.verse||c.fullChapter||Number(v.verse)<=end+2&&Number(v.verseEnd||v.verse)>=start-2);
+  const pending=c.readingBusy||refText(c.ref)===refText(primary)&&options.readingPending?.();
+  stage('read').innerHTML=c.reading?`${c.ref.verse?`<button type="button" class="daily-text-button" data-daily-action="context">${e(t(c.fullChapter?'Show nearby verses':'Read full chapter'))}</button>`:''}<div class="daily-inline-reading">${rows.map(v=>`<p class="${Number(v.verse)<=end&&Number(v.verseEnd||v.verse)>=start?'daily-inline-selected':''}"><button type="button" class="daily-inline-verse" data-daily-verse="${Number(v.verse)}" aria-label="${e(t('Study this verse'))}"><sup>${Number(v.verse)}</sup> ${e(v.text)}</button></p>`).join('')}</div>${evidenceHTML([{kind:'scripture',reference:refText(c.ref),edition:c.reading.copyright||'',text:'',attribution:c.reading.attribution||[]}])}`:`<p role="status">${e(t(pending?'Loading Scripture…':'This verse could not be loaded. Retry or choose another translation.'))}</p>${!pending?`<button class="secondary-btn" type="button" data-daily-action="read">${e(t('Try again'))}</button>`:''}`;
+ }
+ function renderWords(){
+  const c=current;if(!c.ref.verse){stage('words').textContent=t('Select a verse in this chapter to study.');return;}if(!c.original){stage('words').innerHTML=`<p role="status">${e(t(c.originalBusy?'Loading original text…':'Original-language data is currently unavailable.'))}</p>${!c.originalBusy?`<button type="button" class="secondary-btn" data-daily-action="words">${e(t('Try again'))}</button>`:''}`;return;}
+  const original=c.original,rtl=String(original.language).includes('Hebrew')||String(original.language).includes('Aramaic');
+  const row=(w,i,part=null)=>{
+   const lex=original.lexicon?.[w.strong]||{},active=c.word?.i===i&&c.word?.part===part;
+   const gloss=part===null&&w.parts?.length>1?w.parts.map(p=>p.gloss||original.lexicon?.[p.strong]?.gloss||'').filter(Boolean).join(' · '):w.gloss||lex.gloss;
+   const definition=c.language==='ro'?(w.romanianDefinition||w.gloss||t('A full lexicon definition is unavailable for this token.')):(lex.definition||w.gloss||t('A full lexicon definition is unavailable for this token.'));
+   const explanation=part===null?c.explanations.get(i):null;
+   return `<div class="word-item"><button type="button" class="word-row" data-daily-word="${i}" ${part!==null?`data-daily-part="${part}"`:''} aria-expanded="${active}"><span><span class="word-original" ${rtl?'dir="rtl"':''}>${e(w.surface)}</span><small class="word-translit">${e(lex.transliteration||w.strong||'')}</small></span><span><span class="word-gloss">${e(gloss||t('Lexical gloss unavailable'))}</span><small class="word-morph">${e([w.strong,w.morph].filter(Boolean).join(' · '))}</small></span></button>${active?`<div class="daily-word-detail"><p>${e(definition)}</p>${part!==null?`<button type="button" class="secondary-btn" data-daily-word="${i}">${e(t('Open the complete source entry for contextual study'))}</button>`:explanation?`<h5>${e(t('Meaning in this verse'))}</h5><p>${e(explanation.meaning)}</p>${(explanation.alternatives||[]).map(a=>`<p><strong>${e(a.rendering)}</strong> — ${e(a.reason)}</p>`).join('')}${evidenceHTML(explanation.evidence||[])}`:settings().ai&&settings().contextualWords?`<button type="button" class="secondary-btn" data-daily-explain="${i}" ${c.wordBusy?'disabled':''}>${e(t(c.wordBusy?'Explaining…':'Explain this word in context'))}</button><p role="status">${e(c.wordError||'')}</p>`:''}</div>`:''}</div>`;
+  };
+  stage('words').innerHTML=`<div class="original-text" ${rtl?'dir="rtl"':''}>${e(original.text)}</div><p class="source-label">${e(original.edition)} · ${e(t('Tap any word for its lexicon details.'))}</p><div class="word-table">${original.words.map((w,i)=>row(w,i)+(w.parts||[]).map((part,j)=>row(part,i,j)).join('')).join('')}</div>${evidenceHTML([{kind:'scripture',reference:refText(c.ref),edition:original.edition,text:'',attribution:original.attribution||[]}])}`;
+ }
+ function renderMeaning(){
+  const c=current,s=c.study,block=(title,text)=>`<div class="study-block"><h4>${e(t(title))}</h4><p>${e(text||t('Not available'))}</p></div>`;
+  let html='';
+  if(s){
+   html=`<p class="source-label">${e(t('AI-generated study · verify interpretive claims with trusted commentaries.'))}</p>`+block('A direct translation',s.literalTranslation)+block('What the author is saying',s.overview);
+   if(s.keyPhrases?.length)html+=`<div class="study-block"><h4>${e(t('Key expressions'))}</h4>${s.keyPhrases.map(p=>`<div class="phrase-card"><strong>${e(p.original)}</strong><small>${e(p.transliteration)}</small><p><b>${e(p.meaning)}</b> — ${e(p.significance)}</p></div>`).join('')}</div>`;
+   html+=block('Historical setting',s.historicalContext)+`<div data-daily-inline="background"></div>`+block('Literary context',s.literaryContext);
+   if(s.interpretations?.length)html+=`<div class="study-block"><h4>${e(t('Interpretations & nuances'))}</h4><ul>${s.interpretations.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`;
+   if(s.crossReferences?.length)html+=`<div class="study-block"><h4>${e(t('Connected Scripture'))}</h4>${s.crossReferences.map(r=>`<button type="button" class="crossref" data-daily-link="${e(r.reference)}"><strong>${e(label(r.reference))}</strong><span>${e(r.connection)}</span></button>`).join('')}</div>`;
+   html+=block('Reflect & apply',s.application)+block('Textual / translation notes',s.textualNotes);
+  }
+  html+=settings().ai?`<button type="button" class="primary-btn" data-daily-action="generate" ${c.busy||!c.ref.verse?'disabled':''}>${e(t(c.busy?'Creating study…':s?'Regenerate explanation':'Generate verse study'))}</button>${c.busy?`<button type="button" class="daily-text-button" data-daily-cancel="study">${e(t('Cancel'))}</button>`:''}`:`<p>${e(t('Add an API key on the server to enable AI studies'))}</p>`;
+  html+=`<p data-daily-inline="studyError" role="status">${e(c.error||'')}</p><div data-daily-inline="chat"></div>`;stage('meaning').innerHTML=html;renderBackground();renderChat();
+ }
+ function renderBackground(){
+  const host=stage('background'),c=current;if(!host||!c.study)return;
+  if(!settings().background?.enabled){host.innerHTML='';return;}
+  const data=c.background;let html='';
+  if(data?.connections?.length)html=data.connections.map(connection=>`<details class="combined-study-detail"><summary>${e(connection.title)}</summary><p>${e(connection.background)}</p><h5>${e(t('Why it matters here'))}</h5><p>${e(connection.significance)}</p>${connection.christianConnection?`<p>${e(connection.christianConnection)}</p>`:''}${evidenceHTML(data.evidence.filter(s=>[...connection.selectedSourceIds,...connection.backgroundSourceIds].includes(s.id)))}</details>`).join('');
+  if(c.backgroundBusy)html+=`<p role="status">${e(t('Study ready. Adding sourced background and connections…'))}</p><button type="button" class="daily-text-button" data-daily-cancel="background">${e(t('Cancel'))}</button>`;
+  else if(data?.state==='partial')html=`<p class="source-label">${e(t(data.connections.length?'Some additional references could not be loaded. Available background is shown below.':'Your study is ready. Some additional references could not be loaded.'))}</p>`+html;
+  else if(c.backgroundError)html+=`<p role="status">${e(t('Additional background is temporarily unavailable. Your study and conversation remain available.'))}</p>`;
+  if(!c.backgroundBusy&&settings().background?.enabled&&(!data||data.state==='partial'&&data.retrieval?.retryable!==false))html+=`<button type="button" class="secondary-btn" data-daily-action="background">${e(t(data?.state==='partial'?'Retry missing references':c.backgroundError?'Retry background only':'Add background and connections'))}</button>`;
+  host.innerHTML=html;
+ }
+ function renderChat(){
+  const host=stage('chat'),c=current;if(!host)return;
+  if(!settings().ai||!settings().chat||!c.study?.chatContext){host.innerHTML='';return;}
+  host.innerHTML=`<h4>${e(t('Ask about this passage'))}</h4><p class="source-label">${e(t('Conversation stays in memory until you clear it or reload. Only answers you save are added to your notes. Questions and relevant study context are sent to the study service.'))}</p><div role="log">${c.messages.map((m,i)=>m.role==='user'?`<p class="chat-question">${e(m.content)}</p>`:`<article class="chat-answer">${m.paragraphs.map(p=>`<p>${e(p.text)}</p>`).join('')}${evidenceHTML(m.evidence||[])}<button type="button" class="secondary-btn" data-daily-save="${i}" ${m.saved?'disabled':''}>${e(t(m.saved?'Saved to notes':'Save to notes'))}</button></article>`).join('')}</div><form data-daily-chat><label>${e(t('Your question'))}<textarea data-daily-question maxlength="2000" rows="3" ${c.chatBusy?'disabled':''}>${e(c.draft)}</textarea></label><button type="submit" class="primary-btn" ${c.chatBusy?'disabled':''}>${e(t(c.chatBusy?'Answering…':'Ask'))}</button><button type="button" class="secondary-btn" data-daily-action="clear">${e(t('Clear conversation'))}</button>${c.chatBusy?`<button type="button" class="daily-text-button" data-daily-cancel="chat">${e(t('Cancel'))}</button>`:''}<p role="status">${e(c.chatError||'')}</p></form>`;
+ }
+ async function read(){
+  const c=current,ctrl=controller('read'),stamp=serial;c.readingBusy=true;renderRead();
+  try{const data=await chapter(new URLSearchParams({book:c.ref.book,chapter:c.ref.chapter,translation:c.translation}),ctrl.signal);if(!valid(c,ctrl,stamp))return;c.reading=data;}
+  catch{if(!valid(c,ctrl,stamp))return;c.reading=null;}
+  finally{if(valid(c,ctrl,stamp)){c.readingBusy=false;renderRead();}}
+ }
+ async function words(){
+  const c=current;if(!c.ref.verse||c.original||c.originalBusy)return;
+  const ctrl=controller('words'),stamp=serial;c.originalBusy=true;renderWords();
+  try{
+   const originals=[];for(let verse=c.ref.verse;verse<=(c.ref.endVerse||c.ref.verse);verse++)originals.push(await api('/api/original?'+new URLSearchParams({book:c.ref.book,chapter:c.ref.chapter,verse,translation:c.translation}),{signal:ctrl.signal}));
+   if(!valid(c,ctrl,stamp))return;
+   c.original={...originals[0],text:originals.map(s=>s.text).join('\n'),words:originals.flatMap((s,n)=>(s.words||[]).map((w,i)=>({...w,_verse:c.ref.verse+n,_index:i}))),lexicon:Object.assign({},...originals.map(s=>s.lexicon||{}))};
+  }catch{if(!valid(c,ctrl,stamp))return;}
+  finally{if(valid(c,ctrl,stamp)){c.originalBusy=false;renderWords();}}
+ }
+ async function generate(){
+  const c=current;if(!settings().ai||c.busy||!c.ref.verse)return;
+  const ctrl=controller('study'),stamp=serial;requests.get('background')?.abort();requests.get('chat')?.abort();c.backgroundBusy=false;c.chatBusy=false;c.busy=true;c.error='';renderMeaning();
+  try{const study=await post('/api/study',body(c),ctrl);if(!valid(c,ctrl,stamp))return;
+   if(study.reference!==refText(c.ref)||study.language!==c.language)throw Error('Mismatched study');
+   c.study=study;c.background=null;c.messages=[];c.draft='';writeStudy(c.translation,refText(c.ref),study);renderMeaning();if(settings().combined?.enabled)void background();
+  }catch(error){if(valid(c,ctrl,stamp))c.error=error.message||t('Study unavailable');}
+  finally{if(valid(c,ctrl,stamp)){c.busy=false;const button=root.querySelector('[data-daily-action="generate"]');if(button){button.disabled=false;button.textContent=t(c.study?'Regenerate explanation':'Generate verse study');}root.querySelector('[data-daily-cancel="study"]')?.remove();if(stage('studyError'))stage('studyError').textContent=c.error;}}
+ }
+ async function background(){
+  const c=current;if(!c.study?.chatContext||!settings().background?.enabled||c.backgroundBusy)return;
+  const study=c.study,ctrl=controller('background'),stamp=serial;c.backgroundBusy=true;c.backgroundError=false;renderBackground();
+  try{const data=await post('/api/scripture-background',{...body(c),study:core(study)},ctrl);if(!valid(c,ctrl,stamp)||c.study!==study)return;
+   if(data.reference!==refText(c.ref)||data.language!==c.language||data.studyRevision!==study.studyRevision||data.sourceRevision!==settings().background.sourceRevision)throw Error('Mismatched background');
+   if(!['complete','partial'].includes(data.state))throw Error('Background unavailable');c.background=data;writeBackground(c.translation,refText(c.ref),study,data);
+  }catch{if(valid(c,ctrl,stamp))c.backgroundError=true;}
+  finally{if(valid(c,ctrl,stamp)){c.backgroundBusy=false;renderBackground();}}
+ }
+ async function explain(index){
+  const c=current,w=c.original?.words[index];if(!w||c.wordBusy||!settings().ai)return;const ctrl=controller('word'),stamp=serial;c.wordBusy=true;c.wordError='';renderWords();
+  try{const data=await post('/api/word-study',{...body(c),verse:w._verse,tokenIndex:w._index},ctrl);if(valid(c,ctrl,stamp)){if(data.reference!==`${c.ref.book} ${c.ref.chapter}:${w._verse}`||data.tokenIndex!==w._index||data.language!==c.language)throw Error('Mismatched word explanation');c.explanations.set(index,data);}}
+  catch(error){if(valid(c,ctrl,stamp))c.wordError=error.message;}
+  finally{if(valid(c,ctrl,stamp)){c.wordBusy=false;renderWords();}}
+ }
+ async function ask(){
+  const c=current;if(!c.study?.chatContext||c.chatBusy||!c.draft.trim())return;const study=c.study,question=c.draft.trim(),ctrl=controller('chat'),stamp=serial;
+  let history=c.messages.slice(-8).map(m=>({role:m.role,content:m.content.slice(0,4500)}));while(JSON.stringify(history).length>18000)history=history.slice(2);
+  c.chatBusy=true;c.chatError='';renderChat();
+  try{const data=await post('/api/study-chat',{...body(c),study:settings().combined?.enabled&&c.background?.combinedContext?{...core(study),backgroundStudy:c.background}:core(study),question,history},ctrl);
+   if(!valid(c,ctrl,stamp)||c.study!==study)return;if(data.reference!==refText(c.ref)||data.studyRevision!==study.studyRevision||data.language!==c.language)throw Error('Mismatched answer');
+   c.messages.push({role:'user',content:question},{role:'assistant',content:data.paragraphs.map(p=>p.text).join('\n\n'),paragraphs:data.paragraphs,evidence:data.evidence});c.draft='';
+   if(data.backgroundContextStatus==='invalid-or-expired'){c.background=null;c.backgroundError=true;renderBackground();}
+  }catch(error){if(valid(c,ctrl,stamp))c.chatError=error.message;}
+  finally{if(valid(c,ctrl,stamp)){c.chatBusy=false;renderChat();}}
+ }
+ async function select(ref,reading){
+  abort();serial++;if(!ref||!Number.isInteger(ref.chapter)||ref.endVerse-ref.verse>=20)return;const id=key(ref),s=settings();
+  if(!sessions.has(id)){if(sessions.size>=20)sessions.delete(sessions.keys().next().value);const study=readStudy(s.translation,refText(ref));sessions.set(id,{ref:{...ref},translation:s.translation,language:s.language,reading:reading||null,study:study?.language===s.language?study:null,background:null,messages:[],draft:'',explanations:new Map(),word:null});}
+  current=sessions.get(id);if(reading)current.reading=reading;if(current.study)current.background=readBackground(current.translation,refText(ref),current.study)||(current.background?.sourceRevision===s.background?.sourceRevision?current.background:null);
+  setup();show();renderRead();renderWords();renderMeaning();if(!current.reading&&!(refText(ref)===refText(primary)&&options.readingPending?.()))void read();if(view==='words')void words();
+ }
+ async function open(reference){const ref=parseReference(reference);if(!ref){stage('notice').textContent=t('This reference could not be opened.');return;}stage('notice').textContent='';await select(ref);setView('read');options.onReferenceOpen?.(ref);}
+ function setView(next){view=['read','words','meaning'].includes(next)?next:'read';if(!current||!enabled)return;show();if(view==='words')void words();}
+ function activate(nextScope,ref,reading){enabled=true;if(scope!==nextScope||!primary||refText(primary)!==refText(ref)){scope=nextScope;primary={...ref};void select(ref,reading);}else if(current?.translation!==settings().translation){void select(primary,reading);}else if(reading&&current&&current.reading!==reading&&refText(current.ref)===refText(primary)){current.reading=reading;renderRead();}if(current&&!current.reading&&!current.readingBusy)renderRead();if(current?.background&&current.background.sourceRevision!==settings().background?.sourceRevision)current.background=null;if(!settings().background?.enabled){requests.get('background')?.abort();if(current)current.backgroundBusy=false;}show();renderBackground();}
+ root.addEventListener('input',event=>{if(event.target.matches('[data-daily-question]'))current.draft=event.target.value;});
+ root.addEventListener('submit',event=>{if(event.target.matches('[data-daily-chat]')){event.preventDefault();void ask();}});
+ root.addEventListener('click',event=>{
+  const button=event.target.closest('button');if(!button||button.disabled||!current)return;
+  if(button.dataset.dailyLink){void open(button.dataset.dailyLink);return;}
+  if(button.dataset.dailyVerse){void select({...current.ref,verse:Number(button.dataset.dailyVerse),endVerse:Number(button.dataset.dailyVerse)},current.reading);return;}
+  if(button.dataset.dailyWord!==undefined){const i=Number(button.dataset.dailyWord),part=button.dataset.dailyPart===undefined?null:Number(button.dataset.dailyPart);current.word=current.word?.i===i&&current.word?.part===part?null:{i,part};renderWords();return;}
+  if(button.dataset.dailyExplain!==undefined){void explain(Number(button.dataset.dailyExplain));return;}
+  if(button.dataset.dailySave!==undefined){const index=Number(button.dataset.dailySave),m=current.messages[index];if(m&&!m.saved){const saved=saveAnswer(refText(current.ref),m.content,{question:current.messages[index-1]?.content||'',evidence:m.evidence||[],translation:current.translation});if(saved!==false)m.saved=true;else current.chatError=t('The answer was not saved. Your existing notes are unchanged.');renderChat();}return;}
+  if(button.dataset.dailyCancel){const name=button.dataset.dailyCancel;requests.get(name)?.abort();current.busy=false;current.backgroundBusy=false;current.chatBusy=false;if(name==='background')renderBackground();else if(name==='chat')renderChat();else renderMeaning();return;}
+  switch(button.dataset.dailyAction){case 'home':void select(primary);break;case 'context':current.fullChapter=!current.fullChapter;renderRead();break;case 'read':void read();break;case 'words':void words();break;case 'generate':void generate();break;case 'background':void background();break;case 'clear':requests.get('chat')?.abort();current.chatBusy=false;current.messages=[];current.draft='';renderChat();break;}
+ });
+ return {activate,setView,open,generate,background,ask,words,read,get current(){return current;},get busy(){return !!current&&(current.busy||current.backgroundBusy||current.chatBusy||current.wordBusy);},pause(){enabled=false;serial++;abort();},refresh(){if(current){show();renderBackground();}}};
+}
+
+// Embedded in both readers by scripts/build-daily.mjs. No runtime eval/import.
+const DAILY_LABELS={
+ 'Read':'Citește','Word study':'Studiul cuvintelor','Meaning & Context':'Sens și context','Reflect & Practice':'Reflecție și aplicare',
+ 'Verse of the day':'Versetul zilei','A fresh passage for spiritual growth':'Un pasaj nou pentru creștere spirituală',
+ 'Begin daily study':'Începe studiul zilnic','Resume daily study':'Continuă studiul zilnic','Review today’s study':'Recapitulează studiul de astăzi',
+ 'Back':'Înapoi','Continue':'Continuă','Finish today’s study':'Încheie studiul de astăzi','Study completed ✓':'Studiu încheiat ✓',
+ 'Today':'Astăzi','In progress':'În desfășurare','Not started':'Neînceput','Completed':'Încheiat',
+ 'Close verse of the day':'Închide versetul zilei','Show today’s prompt':'Arată îndemnul de astăzi','Later today':'Mai târziu astăzi','Open this prompt each day':'Deschide acest îndemn în fiecare zi',
+ 'Open today’s verse':'Deschide versetul de astăzi','A new daily verse is available. Your current study is preserved.':'Este disponibil un nou verset zilnic. Studiul curent este păstrat.',
+ 'Return to daily verse':'Revino la versetul zilei','Read full chapter':'Citește întregul capitol','Show nearby verses':'Arată versetele din apropiere','Loading Scripture…':'Se încarcă Scriptura…',
+ 'Select a verse in this chapter to study.':'Selectează un verset din acest capitol pentru studiu.','This reference could not be opened.':'Această trimitere nu a putut fi deschisă.',
+ 'What stands out to you in this passage, and how might it shape your understanding or response?':'Ce îți atrage atenția în acest pasaj și cum ți-ar putea modela înțelegerea sau răspunsul?',
+ 'Your reflection is optional. You can revisit this study.':'Reflecția este opțională. Poți reveni la acest studiu.',
+ 'Your reflection and response':'Reflecția și răspunsul tău','Saved on this device':'Salvat pe acest dispozitiv',
+ 'Not saved. Keep this app open and copy your writing.':'Nu s-a salvat. Păstrează aplicația deschisă și copiază textul scris.',
+ 'Study journal':'Jurnal de studiu','Close journal':'Închide jurnalul','Journal view':'Vizualizare jurnal','Daily entries':'Înregistrări zilnice','Earlier study plan':'Parcursul de studiu anterior',
+ 'Each date has its own verse and reflection. Missed days do not hold back today’s verse.':'Fiecare dată are propriul verset și propria reflecție. Zilele omise nu blochează versetul de astăzi.',
+ 'No saved daily studies yet.':'Nu există încă studii zilnice salvate.','No reflection yet.':'Nu există încă o reflecție.','Review this study':'Recapitulează acest studiu',
+ 'Earlier reflection':'Reflecție anterioară','Earlier practice response':'Răspuns anterior de aplicare','Earlier verse notes':'Notițe anterioare la versete',
+ 'Earlier entries are preserved as originally saved.':'Înregistrările anterioare sunt păstrate așa cum au fost salvate.',
+ 'Earlier journal data could not be read. The stored data has not been replaced.':'Datele jurnalului anterior nu au putut fi citite. Datele stocate nu au fost înlocuite.',
+ 'Read in context':'Citește în context','Explore the connections':'Explorează legăturile','Daily study steps':'Etapele studiului zilnic',
+ 'This verse could not be loaded. Retry or choose another translation.':'Acest verset nu a putut fi încărcat. Reîncearcă sau alege altă traducere.',
+ 'Try again':'Reîncearcă','Your daily verse stays the same throughout the day.':'Versetul zilnic rămâne același pe parcursul zilei.'
+};
+const dt=label=>uiLanguage()==='ro'?(DAILY_LABELS[label]||ROMANIAN[label]||label):label;
+const dailyText=value=>value?.[uiLanguage()]||value?.en||'';
+const DAILY_STEPS=['Read','Word study','Meaning & Context','Reflect & Practice'];
+let dailyState=null,dailyWorkspace=null;
+const dailyReference=reference=>{const m=String(reference).match(/^(.+) (\d+):(\d+)$/u);return m?{book:m[1],chapter:Number(m[2]),verse:Number(m[3]),endVerse:Number(m[3])}:null;};
+function dailyRefLabel(reference){const ref=dailyReference(reference);return ref?displayReference(ref.book,ref.chapter,ref.verse):displayRef(reference);}
+function currentDailyLesson(){
+ if(dailyState?.legacy!==null&&dailyState?.legacy!==undefined){const p=journalPosition(dailyState.legacy);return {...p,entry:DAILY_PLAN[p.index],theme:DAILY_THEMES[Math.floor(p.index/7)]};}
+ const date=dailyState?.selected||dailyDateKey(),saved=calendarEntry(dailyState?.journal||{entries:{}},date),selection=calendarSelection(date),entry=DAILY_COLLECTION.find(e=>e.reference===saved?.reference)||selection;
+ return {date,entry,theme:entry.theme};
+}
+function dailyJourney(){
+ if(dailyState.legacy!==null){const old=journalEntry(dailyState.legacyJournal,dailyState.legacy)||{};return {...old,step:dailyState.legacyStep??Math.min(3,old.step||0),response:old.reflection||'',legacy:true};}
+ return calendarEntry(dailyState.journal,dailyState.selected)||{step:0,reached:0,response:''};
+}
+function dailyTouch(){return calendarEntry(dailyState.journal,dailyState.selected,true);}
+function dailySeen(){saveJSON('sela.daily.lastPrompt',dailyState.today);}
+function saveDailyJourney(){
+ const d=dailyState;try{if(d.storageBlocked)throw Error('Unrecognized daily journal');localStorage.setItem(DAILY_CALENDAR_KEY,JSON.stringify(d.journal));d.storageError=false;}catch{d.storageError=true;}
+ if($('dailySaveStatus'))$('dailySaveStatus').textContent=dt(d.storageError?'Not saved. Keep this app open and copy your writing.':'Saved on this device');return !d.storageError;
+}
 function syncDailyNavigation(){
-  const visible=dailyState?.visible!==false,dailyActive=state.view==='read'&&visible;
-  const daily=$('navDaily');
-  if(daily){daily.classList.toggle('active',dailyActive);daily.setAttribute('aria-expanded',String(visible));daily.setAttribute('aria-current',dailyActive?'page':'false');}
-  $('navRead')?.classList.toggle('active',state.view==='read'&&!dailyActive);
-  $('dailyNav')?.setAttribute('aria-expanded',String(visible));
+ const visible=dailyState?.visible!==false,active=state.view==='read'&&visible;
+ $('navDaily')?.classList.toggle('active',active);$('navDaily')?.setAttribute('aria-expanded',String(visible));$('navDaily')?.setAttribute('aria-current',active?'page':'false');$('navRead')?.classList.toggle('active',state.view==='read'&&!active);$('dailyNav')?.setAttribute('aria-expanded',String(visible));
 }
 function setDailyVisible(visible,{focus=false}={}){
-  if(!dailyState)return;
-  dailyState.visible=visible;
-  $('dailyVerseCard')?.classList.toggle('hidden',!visible);
-  syncDailyNavigation();renderDailyFlow();renderGuidedVisibility();
-  if(focus&&!visible&&state.view==='read'){$('chapterTitle')?.setAttribute('tabindex','-1');$('chapterTitle')?.focus();}
+ if(!dailyState)return;dailyState.visible=visible;if(!visible)dailyWorkspace?.pause();else activateDailyWorkspace();
+ $('dailyVerseCard')?.classList.toggle('hidden',!visible);syncDailyNavigation();renderGuidedVisibility();if(focus&&!visible){$('chapterTitle')?.setAttribute('tabindex','-1');$('chapterTitle')?.focus();}
 }
 async function reopenDailyStudy(){
-  guided.mode='daily';
-  if(!dailyState)return;
-  showView('read');closePanel();setDailyVisible(true);setDailyOpen(true);
-  $('dailyVerseCard').scrollIntoView?.({behavior:'auto',block:'start'});$('dailyTitle').focus();
-  await refreshDaily();
+ guided.mode='daily';if(!dailyState)return;showView('read');closePanel();setDailyVisible(true);setDailyOpen(true);await refreshDaily();$('dailyVerseCard').scrollIntoView?.({behavior:'auto',block:'start'});$('dailyTitle').focus();
 }
-
-// Lesson progress is independent of the calendar; dates label actual activity.
-const DAILY_STEPS=['Read','Word study','Meaning','Reflection','Practice'];
-const dailyReference=reference=>{const m=reference.match(/^(.+) (\d+):(\d+)$/u);return {book:m[1],chapter:Number(m[2]),verse:Number(m[3])};};
-function dailyRefLabel(reference){const r=dailyReference(reference);return displayReference(r.book,r.chapter,r.verse);}
-function currentDailyLesson(){const p=journalPosition(dailyState.selected);return {...p,entry:DAILY_PLAN[p.index],theme:DAILY_THEMES[Math.floor(p.index/7)]};}
-function dailyJourney(){return journalEntry(dailyState.journal,dailyState.selected)||{step:0,reached:0,reflection:'',practice:''};}
-function dailyTouch(){return journalEntry(dailyState.journal,dailyState.selected,true,dailyDateKey());}
-function dailySeen(){saveJSON('sela.daily.lastPrompt',dailyState.date);}
-function saveDailyJourney(){
-  const d=dailyState;
-  try{
-    if(d.storageBlocked)throw new Error('Unrecognized journal');
-    localStorage.setItem(STUDY_JOURNAL_KEY,JSON.stringify(d.journal));d.storageError=false;
-  }catch{d.storageError=true;}
-  const el=$('dailySaveStatus');if(el)el.textContent=dt(d.storageError?'Not saved. Keep this app open and copy your writing.':'Saved on this device');
-  if(d.journalOpen)renderDailyJournal();
-  return !d.storageError;
+function activateDailyWorkspace(){
+ if(!dailyWorkspace||!dailyState||dailyState.visible===false||guided.enabled&&guided.mode==='guided')return;
+ const scope=dailyState.legacy===null?dailyState.selected:'legacy:'+dailyState.legacy;
+ dailyWorkspace.activate(scope,dailyReference(currentDailyLesson().entry.reference),dailyState.chapter);
+ dailyWorkspace.setView(['read','words','meaning'][dailyJourney().step]||'read');
 }
 function dailyStatus(j){return j?.completedDate?'Completed':j?'In progress':'Not started';}
-function dailyDates(j){
-  if(!j)return '';
-  return [['Earlier record',j.legacyDate],['Started',j.startedDate],['Last edited',j.updatedDate],['Completed',j.completedDate]]
-    .filter(([,date])=>date).map(([name,date])=>`${dt(name)}: ${date}`).join(' · ');
-}
 function renderDaily(){
-  if(!dailyState||!$('dailyVerseCard'))return;
-  const d=dailyState,lesson=currentDailyLesson(),entry=lesson.entry,j=dailyJourney(),complete=!!j.completedDate;
-  $('dailyVerseCard').lang=uiLanguage();$('dailyVerseCard').classList.toggle('hidden',d.visible===false);syncDailyNavigation();renderGuidedVisibility();
-  if(guided.enabled&&guided.mode==='guided'&&guided.catalogLanguage&&guided.catalogLanguage!==uiLanguage()&&!guided.busy)void loadGuidedCatalog(true);
-  $('dailyDate').dateTime=d.date;$('dailyDate').textContent=new Date(`${d.date}T12:00:00`).toLocaleDateString(uiLanguage()==='ro'?'ro-RO':'en-CA',{month:'long',day:'numeric',year:'numeric'});
-  $('dailyEyebrow').textContent=dt('Verse of the day');$('dailySubtitle').textContent=dt('A daily path of spiritual growth');
-  $('dailyProgress').textContent=`${dt('Day')} ${lesson.day} ${dt('of')} 28 · ${dt('Cycle')} ${lesson.cycle} · ${dt(dailyStatus(journalEntry(d.journal,d.selected)))}`;
-  $('dailyTheme').textContent=dailyText(lesson.theme);$('dailyTitle').textContent=dailyText(entry.title);
-  $('dailyReference').textContent=`${dailyRefLabel(entry.reference)} · ${editionAbbreviation()}`;
-  $('dailyDetails').classList.toggle('hidden',!d.open);$('dailyExpand').classList.toggle('hidden',d.open);$('dailyLater').classList.toggle('hidden',!d.open);
-  $('dailyExpand').setAttribute('aria-expanded',String(d.open));
-  for(const el of document.querySelectorAll('[data-daily-label]'))el.textContent=dt(el.dataset.dailyLabel);
-  $('dailyPromptToggle').checked=d.auto;$('dailyComplete').disabled=complete;$('dailyVerseCard').classList.toggle('daily-complete',complete);
-  $('dailyBridge').textContent=dailyText(entry.bridge).replace(/\bYesterday\b/gu,'In the previous lesson').replace(/\bIeri\b/gu,'În lecția precedentă');
-  $('dailyQuestion').textContent=dailyText(entry.question);$('dailyPractice').textContent=dailyText(entry.practice);
-  $('dailyEntryDates').textContent=dailyDates(journalEntry(d.journal,d.selected));
-  $('dailyResume').classList.toggle('hidden',d.selected===journalNext(d.journal));
-  $('dailyPrevious').innerHTML=d.selected>0?`<button type="button" class="daily-previous" data-daily-lesson="${d.selected-1}">${escapeHTML(dt('Previous lesson'))}: ${escapeHTML(dailyRefLabel(DAILY_PLAN[(d.selected-1)%28].reference))}</button>`:'';
-  $('dailyLinks').innerHTML=entry.links.map(item=>`<button type="button" class="daily-link" data-daily-ref="${escapeHTML(item.reference)}"><strong>${escapeHTML(dailyRefLabel(item.reference))} <span aria-hidden="true">↗</span></strong><span>${escapeHTML(dailyText(item))}</span></button>`).join('');
-  $('dailyThemePath').innerHTML=DAILY_THEMES.map((theme,i)=>`<span role="listitem" ${i===Math.floor(lesson.index/7)?'aria-current="step"':''}>${i+1}. ${escapeHTML(dailyText(theme))}</span>`).join('');
-  $('dailyThemePath').setAttribute('aria-label',dt('Weekly themes'));
-  $('dailyNav').setAttribute('aria-label',dt('Verse of the day'));$('dailyNav').title=dt('Verse of the day');
-  if($('navDailyLabel'))$('navDailyLabel').textContent=dt('Verse of the day');
-  if($('dailyClose')){$('dailyClose').setAttribute('aria-label',dt('Close verse of the day'));$('dailyClose').title=dt('Close verse of the day');}
-  const key=`${d.selected}:${state.translation}`;
-  if(d.key===key&&d.payload){$('dailyVerseText').textContent=d.payload.verseText;translationCredits(d.payload,'dailyCredit');}
-  else{$('dailyVerseText').textContent=dt(d.loading||d.key!==key?'Loading this lesson’s verse…':'This verse could not be loaded. Retry or choose another translation.');translationCredits(null,'dailyCredit');}
-  $('dailyRetry').classList.toggle('hidden',d.key!==key||d.loading||!!d.payload);
-  renderDailyFlow();if(d.journalOpen)renderDailyJournal();
+ const d=dailyState;if(!d)return;const lesson=currentDailyLesson(),j=dailyJourney(),date=d.legacy===null?d.selected:(j.startedDate||j.legacyDate||'');
+ $('dailyVerseCard').lang=uiLanguage();$('dailyVerseCard').classList.toggle('hidden',d.visible===false);syncDailyNavigation();renderGuidedVisibility();
+ if(guided.enabled&&guided.mode==='guided'&&guided.catalogLanguage&&guided.catalogLanguage!==uiLanguage()&&!guided.busy)void loadGuidedCatalog(true);
+ $('dailyDate').dateTime=date;$('dailyDate').textContent=date||dt('Earlier study plan');$('dailyEyebrow').textContent=dt('Verse of the day');$('dailySubtitle').textContent=dt('A fresh passage for spiritual growth');
+ $('dailyTitle').textContent=dailyText(lesson.entry.title);$('dailyReference').textContent=`${dailyRefLabel(lesson.entry.reference)} · ${editionAbbreviation()}`;
+ $('dailyProgress').textContent=dt(dailyStatus(d.legacy===null?calendarEntry(d.journal,d.selected):j));$('dailyTheme').textContent=dailyText(lesson.theme);
+ $('dailyDetails').classList.toggle('hidden',!d.open);$('dailyExpand').classList.toggle('hidden',d.open);$('dailyLater').classList.toggle('hidden',!d.open);$('dailyExpand').setAttribute('aria-expanded',String(d.open));
+ for(const element of $('dailyVerseCard').querySelectorAll('[data-daily-label]'))element.textContent=dt(element.dataset.dailyLabel);
+ $('dailyPromptToggle').checked=d.auto;$('dailyClose').title=dt('Close verse of the day');$('dailyClose').setAttribute('aria-label',dt('Close verse of the day'));$('navDailyLabel').textContent=dt('Verse of the day');$('dailyNav').title=dt('Verse of the day');$('dailyNav').setAttribute('aria-label',dt('Verse of the day'));
+ $('dailyNewDay').classList.toggle('hidden',!d.pendingDay);$('dailyNewDayText').textContent=dt('A new daily verse is available. Your current study is preserved.');
+ $('dailyResume').classList.toggle('hidden',d.legacy===null&&d.selected===d.today&&!d.pendingDay);$('dailyResume').textContent=dt('Open today’s verse');
+ $('dailyEntryDates').textContent=d.legacy===null?d.selected:dt('Earlier entries are preserved as originally saved.');
+ $('dailyLinks').innerHTML=lesson.entry.links.map(item=>{const reference=typeof item==='string'?item:item.reference;return `<button type="button" class="daily-link" data-daily-ref="${escapeHTML(reference)}"><strong>${escapeHTML(dailyRefLabel(reference))}</strong><span>${escapeHTML(dt('Read in context'))}</span></button>`;}).join('');
+ const key=d.selected+':'+d.legacy+':'+state.translation;
+ if(d.key===key&&d.payload){$('dailyVerseText').textContent=d.payload.verseText;translationCredits(d.payload,'dailyCredit');}
+ else{$('dailyVerseText').textContent=dt(d.loading?'Loading Scripture…':'This verse could not be loaded. Retry or choose another translation.');translationCredits(null,'dailyCredit');}
+ $('dailyRetry').classList.toggle('hidden',d.loading||!!d.payload);renderDailyFlow();activateDailyWorkspace();if(d.journalOpen)renderDailyJournal();
 }
 function renderDailyFlow(){
-  if(!dailyState||!$('dailySteps'))return;
-  const d=dailyState,j=dailyJourney(),finished=!!j.completedDate;
-  $('dailySteps').innerHTML=DAILY_STEPS.map((name,i)=>`<button type="button" data-daily-step="${i}" ${i>j.reached?'disabled':''} ${i===j.step?'aria-current="step"':''}><span>${i+1}</span>${escapeHTML(dt(name))}</button>`).join('');
-  $('dailySteps').setAttribute('aria-label',dt('Daily study steps'));
-  document.querySelectorAll('[data-daily-stage]').forEach(el=>el.classList.toggle('hidden',Number(el.dataset.dailyStage)!==j.step));
-  $('dailyStepStatus').textContent=`${j.step+1} / 5 · ${dt(DAILY_STEPS[j.step])}`;
-  $('dailyBack').disabled=j.step===0;$('dailyNext').classList.toggle('hidden',j.step===4);
-  $('dailyNext').textContent=j.step<4?`${dt('Continue')}: ${dt(DAILY_STEPS[j.step+1])} →`:dt('Continue');
-  $('dailyStart').textContent=dt(finished?'Continue my path':j.reached>0?'Resume where I left off':'Begin daily study');
-  if(document.activeElement!==$('dailyReflection'))$('dailyReflection').value=j.reflection;
-  if(document.activeElement!==$('dailyIntention'))$('dailyIntention').value=j.practice;
-  $('dailyReflection').placeholder=dt('In your own words, what have you learned about God, yourself or your response?');
-  $('dailyIntention').placeholder=dt('What will you do, and when will you do it?');
-  $('dailyComplete').textContent=dt(finished?'Study completed ✓':'Finish this study');$('dailyComplete').classList.toggle('hidden',j.step!==4);
-  $('dailySaveStatus').textContent=dt(d.storageError?'Not saved. Keep this app open and copy your writing.':'Saved on this device');
-  const legacy=state.notes[currentDailyLesson().entry.reference];
-  $('dailyLegacyReflection').classList.toggle('hidden',!legacy?.trim());
-  $('dailyLegacyReflection').textContent=legacy?`${dt('Existing verse note (undated)')}: ${legacy}`:'';
-  let continuation=$('dailyStudyContinue');
-  if(!continuation&&$('studyContent')){
-    continuation=document.createElement('button');continuation.id='dailyStudyContinue';continuation.type='button';continuation.className='daily-panel-continue primary-btn';$('studyContent').append?.(continuation);
-    continuation.addEventListener('click',()=>{closePanel();setDailyStep(Math.min(4,dailyJourney().step+1));$('dailyVerseCard').scrollIntoView?.({behavior:'auto',block:'start'});});
-  }
-  if(continuation){
-    const ref=dailyReference(currentDailyLesson().entry.reference),isDaily=state.book===ref.book&&state.chapter===ref.chapter&&state.selected===ref.verse&&!isPassage();
-    continuation.classList.toggle('hidden',d.visible===false||(guided.enabled&&guided.mode==='guided')||!isDaily||!d.open||![1,2].includes(j.step));
-    continuation.textContent=`${dt('Continue daily study')}: ${dt(DAILY_STEPS[Math.min(4,j.step+1)])} →`;
-  }
+ if(!dailyState)return;const d=dailyState,j=dailyJourney(),step=j.step||0;
+ $('dailySteps').innerHTML=DAILY_STEPS.map((name,i)=>`<button type="button" data-daily-step="${i}" ${i===step?'aria-current="step"':''}><span>${i+1}</span>${escapeHTML(dt(name))}</button>`).join('');$('dailySteps').setAttribute('aria-label',dt('Daily study steps'));
+ $('dailyStepStatus').textContent=`${step+1} / 4 · ${dt(DAILY_STEPS[step])}`;$('dailyReflectionStage').classList.toggle('hidden',step!==3);$('dailyStudyWorkspace').classList.toggle('hidden',step===3);
+ $('dailyConnections').classList.toggle('hidden',step===3);
+ $('dailyBack').disabled=step===0;$('dailyNext').classList.toggle('hidden',step===3);$('dailyNext').textContent=step<3?`${dt('Continue')}: ${dt(DAILY_STEPS[step+1])} →`:dt('Continue');
+ $('dailyStart').textContent=dt(j.completedDate?'Review today’s study':j.reached?'Resume daily study':'Begin daily study');$('dailyComplete').classList.toggle('hidden',step!==3||d.legacy!==null);$('dailyComplete').disabled=!!j.completedDate;$('dailyComplete').textContent=dt(j.completedDate?'Study completed ✓':'Finish today’s study');
+ $('dailyQuestion').textContent=dt('What stands out to you in this passage, and how might it shape your understanding or response?');$('dailyReflection').disabled=d.legacy!==null;
+ $('dailyReflection').classList.toggle('hidden',d.legacy!==null);
+ if(document.activeElement!==$('dailyReflection'))$('dailyReflection').value=j.response||'';
+ $('dailyLegacyReflection').classList.toggle('hidden',d.legacy===null);$('dailyLegacyReflection').textContent=d.legacy!==null?[j.reflection&&`${dt('Earlier reflection')}: ${j.reflection}`,j.practice&&`${dt('Earlier practice response')}: ${j.practice}`].filter(Boolean).join('\n\n'):'';
+ $('dailySaveStatus').textContent=dt(d.storageError?'Not saved. Keep this app open and copy your writing.':'Saved on this device');
+ if(dailyWorkspace&&step<3)dailyWorkspace.setView(['read','words','meaning'][step]);
 }
-function setDailyStep(step){
-  if(!dailyState)return;const j=dailyTouch();j.step=Math.max(0,Math.min(4,step));j.reached=Math.max(j.reached,j.step);j.updatedDate=dailyDateKey();
-  saveDailyJourney();dailyState.open=true;dailySeen();renderDaily();
+function setDailyStep(value){
+ if(!dailyState)return;const step=Math.max(0,Math.min(3,Math.trunc(Number(value))||0));dailyState.started=true;dailyState.lastInteraction=Date.now();
+ if(dailyState.legacy!==null)dailyState.legacyStep=step;else{const j=dailyTouch();j.step=step;j.reached=Math.max(j.reached,step);j.updatedAt=new Date().toISOString();saveDailyJourney();}
+ dailyState.open=true;dailySeen();renderDaily();
+}
+async function selectDailyDate(date){
+ if(!Number.isFinite(dailyDayNumber(date)))return;dailyWorkspace?.pause();dailyState.selected=date;dailyState.legacy=null;dailyState.started=false;dailyState.pendingDay=null;dailyState.open=true;dailyState.key='';dailyState.journalOpen=false;$('dailyJournal').classList.add('hidden');
+ guided.mode='daily';showView('read');closePanel();setDailyVisible(true);await refreshDaily(true);$('dailyVerseCard').scrollIntoView?.({behavior:'auto',block:'start'});
 }
 async function selectDailyLesson(ordinal){
-  guided.mode='daily';
-  if(!Number.isSafeInteger(ordinal)||ordinal<0)return;
-  setDailyVisible(true);
-  dailyState.selected=ordinal;dailyState.open=true;dailyState.journalOpen=false;$('dailyJournal').classList.add('hidden');
-  showView('read');closePanel();dailySeen();await refreshDaily();
-  $('dailyVerseCard').scrollIntoView?.({behavior:'auto',block:'start'});
+ if(!Number.isSafeInteger(ordinal)||ordinal<0)return;dailyWorkspace?.pause();dailyState.legacy=ordinal;dailyState.legacyStep=null;dailyState.key='';dailyState.open=true;dailyState.journalOpen=false;$('dailyJournal').classList.add('hidden');guided.mode='daily';showView('read');setDailyVisible(true);await refreshDaily(true);
 }
-function openDailyJournal(){
-  guided.mode='daily';
-  if(!dailyState)return;setDailyVisible(true);showView('read');closePanel();dailyState.journalOpen=true;$('dailyJournal').classList.remove('hidden');
-  dailyState.journalCycle=journalPosition(dailyState.selected).cycle;renderDailyJournal();$('dailyJournal').scrollIntoView?.({behavior:'auto',block:'start'});
-}
+function openDailyJournal(){if(!dailyState)return;guided.mode='daily';showView('read');closePanel();setDailyVisible(true);dailyState.journalOpen=true;$('dailyJournal').classList.remove('hidden');renderDailyJournal();}
 function renderDailyJournal(){
-  const d=dailyState;if(!d||!$('dailyJournalList'))return;
-  $('dailyJournalTitle').textContent=dt('Study journal');$('dailyJournalNote').textContent=dt('Progress follows lessons, not calendar days. Complete more than one lesson whenever you want.');
-  const cycles=new Set([journalPosition(journalNext(d.journal)).cycle,d.journalCycle||1]);
-  for(const key of Object.keys(d.journal.entries))cycles.add(journalPosition(Number(key)).cycle);
-  const picker=$('dailyJournalCycle');picker.innerHTML=[...cycles].sort((a,b)=>b-a).map(c=>`<option value="${c}">${dt('Cycle')} ${c}</option>`).join('');picker.value=String(d.journalCycle||1);
-  picker.setAttribute('aria-label',dt('Study cycle'));
-  const offset=((d.journalCycle||1)-1)*28;
-  $('dailyJournalList').innerHTML=DAILY_PLAN.map((entry,index)=>{
-    const ordinal=offset+index,j=journalEntry(d.journal,ordinal);
-    return `<details class="journal-entry"><summary><span>${escapeHTML(dt('Day'))} ${index+1} · ${escapeHTML(dailyText(entry.title))}<small>${escapeHTML(dailyRefLabel(entry.reference))} · ${escapeHTML(dt(dailyStatus(j)))}</small></span></summary><div class="journal-entry-body"><p class="daily-small">${escapeHTML(dailyDates(j))}</p><h3>${escapeHTML(dt('Your reflection'))}</h3><p class="journal-writing">${escapeHTML(j?.reflection||dt('No reflection yet.'))}</p><h3>${escapeHTML(dt('My next step'))}</h3><p class="journal-writing">${escapeHTML(j?.practice||dt('No practice response yet.'))}</p><button type="button" class="daily-secondary" data-daily-lesson="${ordinal}">${escapeHTML(dt(j?.completedDate?'Review this study':'Open this study'))} →</button></div></details>`;
-  }).join('');
-  const refs=new Set(DAILY_PLAN.map(entry=>entry.reference));
-  const notes=Object.entries(state.notes).filter(([ref,note])=>refs.has(ref)&&note?.trim());
-  $('dailyLegacyNotes').innerHTML=`<h3>${escapeHTML(dt('Existing verse notes (undated)'))}</h3><p class="daily-small">${escapeHTML(dt('Older reflections were saved by verse. Their dates cannot be reconstructed. Earlier records removed by the old history limit cannot be recovered.'))}</p>`+notes.map(([ref,note])=>`<details class="journal-entry"><summary>${escapeHTML(dailyRefLabel(ref))}</summary><div class="journal-entry-body"><p class="journal-writing">${escapeHTML(note)}</p><button type="button" class="daily-secondary" data-legacy-note="${escapeHTML(ref)}">${escapeHTML(dt('Open verse notes'))} →</button></div></details>`).join('');
-}
-async function openDailyTool(mode){
-  const ordinal=dailyState.selected,ref=dailyReference(currentDailyLesson().entry.reference);
-  if(state.book===ref.book&&state.chapter===ref.chapter&&state.selected===ref.verse&&!isPassage()){openPanel();switchTab(mode==='meaning'?'meaning':'words');}
-  else await openDailyPassage(currentDailyLesson().entry.reference,mode);
-  if(dailyState.selected!==ordinal)return;dailyState.open=true;renderDaily();
+ const d=dailyState,old=d.journalView==='earlier';$('dailyJournalTitle').textContent=dt('Study journal');$('dailyJournalNote').textContent=dt('Each date has its own verse and reflection. Missed days do not hold back today’s verse.');
+ $('dailyJournalCycle').innerHTML=`<option value="daily">${escapeHTML(dt('Daily entries'))}</option><option value="earlier">${escapeHTML(dt('Earlier study plan'))}</option>`;$('dailyJournalCycle').value=old?'earlier':'daily';
+ $('dailyJournalList').innerHTML=old?Object.entries(d.legacyJournal.entries).sort((a,b)=>Number(b[0])-Number(a[0])).map(([ordinal,record])=>`<details class="journal-entry"><summary>${escapeHTML(dailyRefLabel(record.reference))} · ${escapeHTML(record.startedDate||record.legacyDate||dt('Earlier study plan'))}</summary><p class="journal-writing">${escapeHTML(record.reflection||'')}</p><p class="journal-writing">${escapeHTML(record.practice||'')}</p><button type="button" class="daily-secondary" data-daily-lesson="${ordinal}">${escapeHTML(dt('Review this study'))}</button></details>`).join(''):Object.entries(d.journal.entries).sort((a,b)=>b[0].localeCompare(a[0])).map(([date,record])=>`<details class="journal-entry"><summary>${escapeHTML(date)} · ${escapeHTML(dailyRefLabel(record.reference))} · ${escapeHTML(dt(dailyStatus(record)))}</summary><p class="journal-writing">${escapeHTML(record.response||dt('No reflection yet.'))}</p><button type="button" class="daily-secondary" data-daily-date="${date}">${escapeHTML(dt('Review this study'))}</button></details>`).join('')||`<p>${escapeHTML(dt('No saved daily studies yet.'))}</p>`;
+ $('dailyLegacyNotes').innerHTML=(d.legacyBlocked?`<p role="status">${escapeHTML(dt('Earlier journal data could not be read. The stored data has not been replaced.'))}</p>`:'')+`<h3>${escapeHTML(dt('Earlier verse notes'))}</h3>`+Object.entries(state.notes).filter(([ref,note])=>validDailyReference(ref)&&typeof note==='string'&&note.trim()).map(([ref,note])=>`<details><summary>${escapeHTML(dailyRefLabel(ref))}</summary><p class="journal-writing">${escapeHTML(note)}</p></details>`).join('');
 }
 async function refreshDaily(force=false,now=new Date()){
-  if(!dailyState)return;const d=dailyState,today=dailyDateKey(now);
-  if(today!==d.date){d.date=today;d.open=d.auto&&savedJSON('sela.daily.lastPrompt','')!==today;if(d.open)dailySeen();}
-  const key=`${d.selected}:${state.translation}`;
-  if(!force&&d.key===key){renderDaily();return;}
-  d.abort?.abort();const ctrl=new AbortController();d.abort=ctrl;d.key=key;d.payload=null;d.loading=true;renderDaily();
-  const ref=dailyReference(currentDailyLesson().entry.reference);
-  try{
-    const data=await requestChapter(new URLSearchParams({book:ref.book,chapter:ref.chapter,translation:state.translation}),ctrl.signal);
-    if(ctrl.signal.aborted||d.abort!==ctrl)return;
-    const verse=data.verses?.find(item=>Number(item.verse)===ref.verse);if(!verse?.text)throw new Error('Lesson verse unavailable');
-    d.payload={verseText:verse.text,copyright:data.copyright,attribution:data.attribution};
-  }catch{ /* The edition-specific retry state leaves the ordinary reader usable. */ }
-  finally{if(d.abort===ctrl&&!ctrl.signal.aborted){d.loading=false;renderDaily();}}
+ const d=dailyState;if(!d)return;const today=dailyDateKey(now);
+ if(today!==d.today){
+  const active=d.storageError||d.lastInteraction&&Date.now()-d.lastInteraction<120000&&d.open&&d.visible||dailyWorkspace?.busy||d.legacy!==null||d.selected!==d.today;
+  d.today=today;d.date=today;if(active)d.pendingDay=today;else {d.selected=today;d.started=false;d.key='';d.open=d.auto&&savedJSON('sela.daily.lastPrompt','')!==today;}
+ }
+ const key=d.selected+':'+d.legacy+':'+state.translation;if(!force&&d.key===key){renderDaily();return;}
+ d.abort?.abort();dailyWorkspace?.pause();const ctrl=new AbortController();d.abort=ctrl;d.key=key;d.payload=null;d.chapter=null;d.loading=true;renderDaily();
+ const ref=dailyReference(currentDailyLesson().entry.reference),translation=state.translation;
+ try{const data=await requestChapter(new URLSearchParams({book:ref.book,chapter:ref.chapter,translation}),ctrl.signal);if(ctrl.signal.aborted||d.abort!==ctrl||translation!==state.translation)return;const verse=data.verses?.find(v=>Number(v.verse)<=ref.verse&&Number(v.verseEnd||v.verse)>=ref.verse);if(!verse?.text)throw Error('Daily verse unavailable');d.chapter=data;d.payload={verseText:verse.text,copyright:data.copyright,attribution:data.attribution};}
+ catch{ /* Inline failure preserves the reader and private writing. */ }
+ finally{if(d.abort===ctrl&&!ctrl.signal.aborted){d.loading=false;renderDaily();}}
 }
 function setDailyOpen(open){if(!dailyState)return;dailyState.open=open;dailySeen();renderDaily();}
 async function openDailyPassage(reference,mode='study'){
-  const ref=dailyReference(reference);setDailyOpen(false);await navigate(ref.book,ref.chapter,mode==='context'?null:ref.verse);
-  if(state.book===ref.book&&state.chapter===ref.chapter&&state.selected===ref.verse&&!isPassage()){if(mode==='notes')switchTab('notes');if(mode==='meaning')switchTab('meaning');}
+ setDailyVisible(true);dailyState.open=true;dailyState.started=true;await dailyWorkspace.open(reference);setDailyStep(mode==='meaning'?2:mode==='context'?0:1);
 }
+async function openDailyTool(mode){setDailyStep(mode==='meaning'?2:1);activateDailyWorkspace();}
 function initDaily(){
-  if(!$('dailyVerseCard'))return;
-  const today=dailyDateKey();let anchor=savedJSON('sela.daily.anchor','');
-  if(!Number.isFinite(dailyDayNumber(anchor))){anchor=today;saveJSON('sela.daily.anchor',anchor);}
-  let raw=null,saved=null,storageBlocked=false;
-  try{raw=localStorage.getItem(STUDY_JOURNAL_KEY);saved=raw?JSON.parse(raw):null;if(raw&&(!saved||saved.schema!==1||!journalObject(saved.entries)||saved.planId&&saved.planId!==DAILY_PLAN_ID))storageBlocked=true;}catch{storageBlocked=true;}
-  const journal=loadStudyJournal(saved,{anchor,journeys:savedJSON('sela.daily.journeys',{}),completed:savedJSON('sela.daily.completed',{})});
-  dailyState={visible:true,anchor,date:today,auto:savedJSON('sela.daily.auto',true)!==false,journal,selected:journalNext(journal),journalOpen:false,journalCycle:1,storageBlocked,storageError:false,key:'',payload:null,loading:false,abort:null};
-  dailyState.open=dailyState.auto&&savedJSON('sela.daily.lastPrompt','')!==today;if(dailyState.open)dailySeen();
-  // Do not touch the original legacy keys or ordinary verse notes during migration.
-  saveDailyJourney();
-  $('dailyClose')?.addEventListener('click',event=>{event.stopPropagation();setDailyVisible(false,{focus:true});});
-  $('navDaily')?.addEventListener('click',()=>{void reopenDailyStudy();});
-  $('dailyExpand').addEventListener('click',()=>setDailyOpen(true));$('dailyLater').addEventListener('click',()=>setDailyOpen(false));
-  $('dailyRetry').addEventListener('click',()=>void refreshDaily(true));
-  $('dailyPromptToggle').addEventListener('change',event=>{dailyState.auto=event.target.checked;saveJSON('sela.daily.auto',dailyState.auto);});
-  $('dailyComplete').addEventListener('click',()=>{
-    if(dailyJourney().step!==4||dailyJourney().completedDate)return;
-    if(!dailyJourney().practice.trim()){toast(dt('Choose a concrete action before finishing.'));$('dailyIntention').focus();return;}
-    const j=dailyTouch();j.completedDate=dailyDateKey();j.updatedDate=j.completedDate;saveDailyJourney();renderDaily();
-  });
-  $('dailyStart').addEventListener('click',()=>{if(dailyJourney().completedDate){void selectDailyLesson(journalNext(dailyState.journal));return;}dailyTouch();saveDailyJourney();setDailyOpen(true);});
-  $('dailyResume').addEventListener('click',()=>void selectDailyLesson(journalNext(dailyState.journal)));
-  $('dailyJournalOpen').addEventListener('click',openDailyJournal);$('savedJournalOpen')?.addEventListener('click',openDailyJournal);
-  $('dailyJournalClose').addEventListener('click',()=>{dailyState.journalOpen=false;$('dailyJournal').classList.add('hidden');});
-  $('dailyJournalCycle').addEventListener('change',event=>{dailyState.journalCycle=Number(event.target.value);renderDailyJournal();});
-  $('dailyBack').addEventListener('click',()=>setDailyStep(dailyJourney().step-1));$('dailyNext').addEventListener('click',()=>setDailyStep(dailyJourney().step+1));
-  $('dailySteps').addEventListener('click',event=>{const b=event.target.closest('[data-daily-step]');if(b&&!b.disabled&&Number(b.dataset.dailyStep)<=dailyJourney().reached)setDailyStep(Number(b.dataset.dailyStep));});
-  $('dailySuggest').addEventListener('click',()=>{const j=dailyTouch();j.practice=dailyText(currentDailyLesson().entry.practice);j.updatedDate=dailyDateKey();saveDailyJourney();renderDailyFlow();});
-  for(const [id,field]of [['dailyIntention','practice'],['dailyReflection','reflection']])$(id).addEventListener('input',event=>{const j=dailyTouch();j[field]=event.target.value;j.updatedDate=dailyDateKey();saveDailyJourney();$('dailyEntryDates').textContent=dailyDates(j);});
-  $('dailyVerseCard').addEventListener('click',event=>{
-    const lesson=event.target.closest('[data-daily-lesson]'),legacy=event.target.closest('[data-legacy-note]');
-    if(lesson){void selectDailyLesson(Number(lesson.dataset.dailyLesson));return;}if(legacy){void openDailyPassage(legacy.dataset.legacyNote,'notes');return;}
-    const link=event.target.closest('[data-daily-ref]'),action=event.target.closest('[data-daily-open]'),tool=event.target.closest('[data-daily-tool]');
-    if(link)void openDailyPassage(link.dataset.dailyRef);if(action)void openDailyPassage(currentDailyLesson().entry.reference,action.dataset.dailyOpen);if(tool)void openDailyTool(tool.dataset.dailyTool);
-  });
-  $('dailyNav').addEventListener('click',()=>{void selectDailyLesson(journalNext(dailyState.journal));$('dailyTitle').focus();});
-  const resume=()=>{if(document.visibilityState!=='hidden')void refreshDaily();};document.addEventListener?.('visibilitychange',resume);window.addEventListener('focus',resume);
-  if(typeof setInterval==='function')setInterval(resume,60000);void refreshDaily();
+ if(!$('dailyVerseCard'))return;const today=dailyDateKey();let loaded,legacy=null,legacyBlocked=false;
+ try{const raw=localStorage.getItem(DAILY_CALENDAR_KEY);loaded=loadDailyCalendar(raw?JSON.parse(raw):null);}catch{loaded={journal:loadDailyCalendar(null).journal,blocked:true};}
+ try{const raw=localStorage.getItem(STUDY_JOURNAL_KEY);legacy=raw?JSON.parse(raw):null;if(raw&&(!legacy||legacy.schema!==1||!journalObject(legacy.entries)||legacy.planId&&legacy.planId!==DAILY_PLAN_ID))legacyBlocked=true;}catch{legacyBlocked=true;}
+ dailyState={today,date:today,selected:today,legacy:null,legacyStep:null,legacyJournal:legacyBlocked?{entries:{}}:loadStudyJournal(legacy,{anchor:savedJSON('sela.daily.anchor',''),journeys:savedJSON('sela.daily.journeys',{}),completed:savedJSON('sela.daily.completed',{})}),legacyBlocked,journal:loaded.journal,storageBlocked:loaded.blocked,storageError:loaded.blocked,visible:true,open:false,auto:savedJSON('sela.daily.auto',true)!==false,journalOpen:false,journalView:'daily',started:false,lastInteraction:0,pendingDay:null,key:'',payload:null,chapter:null};
+ dailyState.open=dailyState.auto&&savedJSON('sela.daily.lastPrompt','')!==today;if(dailyState.open)dailySeen();
+ const cache=savedJSON('sela.dailyStudies.v1',{}),studies=cache&&typeof cache==='object'&&!Array.isArray(cache)?cache:{},rawBackground=savedJSON('sela.dailyBackground.v1',{}),backgrounds=rawBackground&&typeof rawBackground==='object'&&!Array.isArray(rawBackground)?rawBackground:{};
+ const backgroundKey=(translation,reference,study)=>`${translation}:${reference}:${study.studyRevision}:${state.scriptureBackground?.sourceRevision}`;
+ dailyWorkspace=createDailyStudy({root:$('dailyStudyWorkspace'),api,chapter:requestChapter,readingPending:()=>dailyState.loading,settings:()=>({translation:state.translation,language:uiLanguage(),ai:state.aiEnabled,combined:state.combinedStudy,background:state.scriptureBackground,contextualWords:state.contextualWords,chat:state.passageChat}),translate:dt,parseReference,referenceLabel:displayRef,evidenceHTML:backgroundEvidence,onReferenceOpen:()=>setDailyStep(0),
+  readStudy:(translation,reference)=>studies[translation+':'+reference]||state.studies[translation+':'+reference],
+  writeStudy:(translation,reference,study)=>{studies[translation+':'+reference]=study;while(Object.keys(studies).length>40)delete studies[Object.keys(studies)[0]];saveJSON('sela.dailyStudies.v1',studies);},
+  readBackground:(translation,reference,study)=>{const data=backgrounds[backgroundKey(translation,reference,study)];return data&&data.reference===reference&&data.studyRevision===study.studyRevision&&data.sourceRevision===state.scriptureBackground?.sourceRevision?data:null;},
+  writeBackground:(translation,reference,study,data)=>{if(!data.combinedContext)return;backgrounds[backgroundKey(translation,reference,study)]=data;while(Object.keys(backgrounds).length>20)delete backgrounds[Object.keys(backgrounds)[0]];saveJSON('sela.dailyBackground.v1',backgrounds);},
+  saveAnswer:(reference,text,meta)=>{const sources=(meta.evidence||[]).map(s=>`${s.reference||s.id} — ${s.edition||s.identifier||''}\n${s.text||''}`).join('\n\n'),addition=`${reference} (${meta.translation.toUpperCase()})\n${meta.question}\n\n${text}${sources?'\n\n'+dt('Sources used')+':\n'+sources:''}`,next={...state.notes,[reference]:[state.notes[reference],addition].filter(Boolean).join('\n\n')};try{localStorage.setItem('sela.notes',JSON.stringify(next));}catch{toast(dt('The answer was not saved. Your existing notes are unchanged.'));return false;}state.notes=next;if(refKey()===reference&&document.activeElement!==$('noteInput'))$('noteInput').value=next[reference];renderSaved();return true;}
+ });
+ $('dailyClose').addEventListener('click',()=>setDailyVisible(false,{focus:true}));$('navDaily').addEventListener('click',()=>void reopenDailyStudy());$('dailyNav').addEventListener('click',()=>void selectDailyDate(dailyState.today));
+ $('dailyExpand').addEventListener('click',()=>setDailyOpen(true));$('dailyLater').addEventListener('click',()=>setDailyOpen(false));$('dailyRetry').addEventListener('click',()=>void refreshDaily(true));
+ $('dailyPromptToggle').addEventListener('change',event=>{dailyState.auto=event.target.checked;saveJSON('sela.daily.auto',dailyState.auto);});
+ $('dailyStart').addEventListener('click',()=>{dailyState.started=true;if(dailyState.legacy===null){dailyTouch();saveDailyJourney();}setDailyOpen(true);});
+ $('dailyResume').addEventListener('click',()=>void selectDailyDate(dailyState.today));$('dailyNewDayOpen').addEventListener('click',()=>void selectDailyDate(dailyState.today));
+ $('dailyBack').addEventListener('click',()=>setDailyStep(dailyJourney().step-1));$('dailyNext').addEventListener('click',()=>setDailyStep(dailyJourney().step+1));
+ $('dailySteps').addEventListener('click',event=>{const b=event.target.closest('[data-daily-step]');if(b)setDailyStep(Number(b.dataset.dailyStep));});
+ $('dailyReflection').addEventListener('input',event=>{if(dailyState.legacy!==null)return;const j=dailyTouch();j.response=event.target.value;j.updatedAt=new Date().toISOString();dailyState.started=true;saveDailyJourney();});
+ $('dailyComplete').addEventListener('click',()=>{if(dailyState.legacy!==null||dailyJourney().step!==3)return;const j=dailyTouch();j.completedDate=dailyDateKey();j.updatedAt=new Date().toISOString();saveDailyJourney();renderDaily();});
+ $('dailyJournalOpen').addEventListener('click',openDailyJournal);$('savedJournalOpen')?.addEventListener('click',openDailyJournal);$('dailyJournalClose').addEventListener('click',()=>{dailyState.journalOpen=false;$('dailyJournal').classList.add('hidden');});
+ $('dailyJournalCycle').addEventListener('change',event=>{dailyState.journalView=event.target.value;renderDailyJournal();});
+ $('dailyVerseCard').addEventListener('click',event=>{const old=event.target.closest('[data-daily-lesson]'),date=event.target.closest('[data-daily-date]'),link=event.target.closest('[data-daily-ref]');if(old)void selectDailyLesson(Number(old.dataset.dailyLesson));if(date)void selectDailyDate(date.dataset.dailyDate);if(link)void openDailyPassage(link.dataset.dailyRef,'context');});
+ for(const type of ['click','input'])$('dailyVerseCard').addEventListener(type,()=>{dailyState.lastInteraction=Date.now();});
+ const resume=()=>{if(document.visibilityState!=='hidden')void refreshDaily();};document.addEventListener?.('visibilitychange',resume);window.addEventListener('focus',resume);if(typeof setInterval==='function')setInterval(resume,60000);void refreshDaily();
 }
 
 // END SELA DAILY
@@ -1510,12 +1590,15 @@ function mountScriptureBackground(study){
  $('scriptureBackground')?.remove();
  if(!state.scriptureBackground?.enabled||!state.aiEnabled||study!==state.studies[studyKey()]||!study?.chatContext)return;
  const id=backgroundIdentity(study),session=backgroundSessions.get(id);
- if(session?.data&&session.data.connections.length===0&&['complete','partial'].includes(session.data.state))return;
+ if(session?.data&&session.data.connections.length===0&&session.data.state==='complete')return;
  const host=document.createElement('section');host.id='scriptureBackground';host.className='scripture-background';host.setAttribute('aria-labelledby','backgroundHeading');
  let html=`<h4 id="backgroundHeading">${t('Scripture Background & Connections')}</h4><p>${t('Discover the references, practices and beliefs behind the author’s words.')}</p>`;
+ if(session?.data?.state==='partial'){
+  html+=`<p class="source-label" role="status">${t(partialBackgroundMessage(session.data))}</p>${session.data.retrieval?.retryable!==false?`<button type="button" class="secondary-btn" data-background-load ${session.pending?'disabled':''}>${t(session.pending?'Exploring background…':'Retry missing references')}</button>`:''}${session.pending?` <button type="button" class="secondary-btn" data-background-cancel>${t('Cancel')}</button>`:''}`;
+ }
  if(session?.data?.connections.length){
   html+=session.data.connections.map(c=>`<details class="background-connection"><summary>${escapeHTML(c.title)}</summary><p>${escapeHTML(c.background)}</p><h5>${t('Why it matters here')}</h5><p>${escapeHTML(c.significance)}</p>${c.christianConnection?`<h5>${t('Christian connection')}</h5><p>${escapeHTML(c.christianConnection)}</p>`:''}${backgroundEvidence(session.data.evidence.filter(s=>[...c.selectedSourceIds,...c.backgroundSourceIds].includes(s.id)))}</details>`).join('');
- }else{
+ }else if(session?.data?.state!=='partial'){
   html+=`<button type="button" class="secondary-btn" data-background-load ${session?.pending?'disabled':''}>${t(session?.pending?'Exploring background…':'Explore background and connections')}</button>${session?.pending?` <button type="button" class="secondary-btn" data-background-cancel>${t('Cancel')}</button>`:''}${session?.unavailable?`<p class="source-label" role="status">${t('Additional background is temporarily unavailable. Your existing study is ready.')}</p>`:''}`;
  }
  host.innerHTML=html;host.addEventListener('click',e=>{
@@ -1538,7 +1621,7 @@ async function loadScriptureBackground(){
  const study=state.studies[studyKey()],id=backgroundIdentity(study);
  if(!id||!state.scriptureBackground?.enabled||backgroundSessions.get(id)?.pending)return;
  if(backgroundSessions.size>=40)backgroundSessions.delete(backgroundSessions.keys().next().value);
- const session={pending:true,data:null,unavailable:false};backgroundSessions.set(id,session);
+ const session={pending:true,data:backgroundSessions.get(id)?.data||null,unavailable:false};backgroundSessions.set(id,session);
  const controller=new AbortController();backgroundRequest?.abort();backgroundRequest=controller;
  const serial=state.studySerial,reference=refKey(),translation=state.translation;
  mountScriptureBackground(study);
@@ -1564,8 +1647,13 @@ Object.assign(ROMANIAN,{
  'Additional background is temporarily unavailable. Your study and conversation remain available.':'Contextul suplimentar nu este disponibil momentan. Studiul și conversația rămân disponibile.',
  'Study the selected passage, then add sourced background and connections where relevant.':'Studiază pasajul selectat, apoi adaugă context și conexiuni documentate, acolo unde sunt relevante.',
  'Your saved study remains available. Regenerate its explanation to renew access to additional sources.':'Studiul salvat rămâne disponibil. Regenerează explicația pentru a reînnoi accesul la sursele suplimentare.',
- 'Biblical connection':'Conexiune biblică'
+ 'Biblical connection':'Conexiune biblică',
+ 'Some additional references could not be loaded. Available background is shown below.':'Unele trimiteri suplimentare nu au putut fi încărcate. Contextul disponibil este afișat mai jos.',
+ 'Your study is ready. Some additional references could not be loaded.':'Studiul este gata. Unele trimiteri suplimentare nu au putut fi încărcate.',
+ 'Your saved background remains available. Additional background could not be refreshed.':'Contextul salvat rămâne disponibil. Contextul suplimentar nu a putut fi reîmprospătat.',
+ 'Retry missing references':'Reîncearcă trimiterile lipsă'
 });
+function partialBackgroundMessage(data){if(data?.serviceIssue)return 'Your saved background remains available. Additional background could not be refreshed.';return data?.connections?.length?'Some additional references could not be loaded. Available background is shown below.':'Your study is ready. Some additional references could not be loaded.';}
 function coreStudy(study){const {backgroundStudy,...core}=study;return core;}
 const combinedStored=savedJSON('sela.studyBackground.v1',{});
 const combinedSaved=combinedStored&&typeof combinedStored==='object'&&!Array.isArray(combinedStored)?combinedStored:{};
@@ -1587,7 +1675,8 @@ function renderCombinedStudy(study){
  let message='',action='';
  if(session?.pending){message=t('Study ready. Adding sourced background and connections…');action=`<button type="button" class="daily-text-button" data-combined-cancel>${t('Cancel')}</button>`;}
  else if(session?.renew){message=t('Your saved study remains available. Regenerate its explanation to renew access to additional sources.');action=`<button type="button" class="secondary-btn" data-combined-renew>${t('Regenerate explanation')}</button>`;}
- else if(session?.unavailable){message=t('Additional background is temporarily unavailable. Your study and conversation remain available.');action=`<button type="button" class="secondary-btn" data-combined-load>${t('Retry background only')}</button>`;}
+ else if(data?.state==='partial'){message=t(partialBackgroundMessage(data));if(data.retrieval?.retryable!==false||data.serviceIssue?.retryable)action=`<button type="button" class="secondary-btn" data-combined-load>${t('Retry missing references')}</button>`;}
+ else if(session?.unavailable){message=t(data?.connections?.length?'Your saved background remains available. Additional background could not be refreshed.':'Additional background is temporarily unavailable. Your study and conversation remain available.');action=`<button type="button" class="secondary-btn" data-combined-load>${t('Retry background only')}</button>`;}
  else if(session?.cancelled){message=t('Background paused. Your study and conversation remain available.');action=`<button type="button" class="secondary-btn" data-combined-load>${t('Retry background only')}</button>`;}
  else if(!data&&study.chatContext&&state.aiEnabled){action=`<button type="button" class="secondary-btn" data-combined-load>${t('Add background and connections')}</button>`;}
  progress.innerHTML=`${message?`<p role="status" aria-live="polite">${escapeHTML(message)}</p>`:''}${action}`;
@@ -1618,7 +1707,7 @@ async function loadCombinedStudy(){
    session.data=data;combinedSaved[id]=data;
    while(Object.keys(combinedSaved).length>20)delete combinedSaved[Object.keys(combinedSaved)[0]];
    saveJSON('sela.studyBackground.v1',combinedSaved);
-   if(data.state==='partial')session.unavailable=true;
+   // A partial result is usable, reviewed background, not an outage.
   }else session.unavailable=true;
  }catch(error){if(!controller.signal.aborted&&state.studies[key]===study&&id===backgroundIdentity()){session.unavailable=true;session.renew=error.status===409&&/Regenerate|expired study|Invalid study context/iu.test(error.message||'');}}
  finally{
@@ -1675,7 +1764,7 @@ function renderGuidedVisibility(){
 }
 async function setGuidedMode(mode){
  if(mode==='guided'&&!guided.enabled)return;
- guided.mode=mode==='guided'?'guided':'daily';if(dailyState)dailyState.visible=true;showView('read');closePanel();renderDaily();renderGuidedVisibility();
+ guided.mode=mode==='guided'?'guided':'daily';if(guided.mode==='guided')dailyWorkspace?.pause();if(dailyState)dailyState.visible=true;showView('read');closePanel();renderDaily();renderGuidedVisibility();
  if(guided.mode==='guided'){if(guided.contextKey&&guided.contextKey.endsWith(':'+state.translation)&&guided.session)renderGuided();else await loadGuidedCatalog(true);$('guidedStudyCard')?.scrollIntoView?.({behavior:'auto',block:'start'});}else $('dailyVerseCard')?.scrollIntoView?.({behavior:'auto',block:'start'});
 }
 function saveGuided(){
