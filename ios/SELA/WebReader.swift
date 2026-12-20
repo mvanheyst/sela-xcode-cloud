@@ -22,7 +22,7 @@ struct WebReader: UIViewRepresentable {
         reader.scrollView.contentInsetAdjustmentBehavior = .never
         // Unique document identity prevents reusing an older cached reader page.
         reader.load(URLRequest(
-            url: URL(string: "sela://app/index.html?reader=1.8.1")!,
+            url: URL(string: "sela://app/index.html?reader=1.9.0")!,
             cachePolicy: .reloadIgnoringLocalCacheData
         ))
         return reader
@@ -97,7 +97,7 @@ struct WebReader: UIViewRepresentable {
             request.timeoutInterval = 80
             request.setValue("application/json", forHTTPHeaderField: "Accept")
             if method == "POST" {
-                guard let text = body["body"] as? String, text.utf8.count <= (relative.path == "/api/scripture-background" ? 240_000 : relative.path == "/api/study-chat" ? 72_000 : 10_000) else {
+                guard let text = body["body"] as? String, text.utf8.count <= (["/api/scripture-background", "/api/study-chat"].contains(relative.path) ? 240_000 : 10_000) else {
                     replyHandler(nil, "Invalid study request."); return
                 }
                 request.httpBody = text.data(using: .utf8)
