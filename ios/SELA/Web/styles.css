@@ -75,3 +75,25 @@
 .combined-study-detail article+article{border-top:1px solid var(--line);margin-top:18px;padding-top:12px}
 .combined-study-detail h5{font-size:14px;margin:16px 0 7px}.combined-study-detail p{overflow-wrap:anywhere}
 @media(max-width:600px){.combined-study-detail{padding:12px}.combined-study-progress button{margin-top:8px}}
+/* BEGIN SELA DAILY INLINE */
+#dailyVerseCard .daily-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}
+#dailyVerseCard .daily-steps button{white-space:normal;min-height:3.1rem}
+.daily-study-workspace{border-top:1px solid var(--line);padding-top:1rem;min-width:0}
+.daily-inline-heading{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:1rem;flex-wrap:wrap}
+.daily-inline-reading{max-height:30rem;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;font:var(--reader-font)/1.8 var(--serif)}
+.daily-inline-reading p{margin:.25rem 0;padding:.55rem .75rem;border-radius:.6rem;line-height:1.75}
+.daily-inline-reading p.daily-inline-selected{background:var(--soft);box-shadow:inset 3px 0 var(--forest)}
+.daily-inline-verse{font:inherit;color:inherit;text-align:start;border:0;background:none;padding:0;width:100%;cursor:pointer}
+.daily-inline-verse sup{font-family:var(--sans);color:var(--forest);margin-inline-end:.4rem}
+.daily-study-workspace .word-table{margin-top:1rem}.daily-study-workspace .word-row{width:100%}
+.daily-study-workspace .word-original,.daily-study-workspace .word-gloss,.daily-study-workspace .word-translit,.daily-study-workspace .word-morph{display:block}
+.daily-study-workspace .word-row>span{min-width:0}.daily-study-workspace .word-row>span:last-child{text-align:end}
+.daily-study-workspace .daily-word-detail{padding:1rem;border-inline-start:3px solid var(--forest);background:var(--soft)}
+.daily-study-workspace textarea{display:block;box-sizing:border-box;max-width:100%;width:100%;font:inherit;border:1px solid var(--line);border-radius:.6rem;padding:.7rem;margin:.6rem 0;color:var(--ink);background:var(--paper,#fff)}
+.daily-study-workspace .study-block{margin:1.5rem 0}.daily-study-workspace .study-block>p{white-space:pre-wrap}
+.daily-study-workspace .crossref{display:block;width:100%;text-align:start}.daily-study-workspace .crossref span{display:block}
+.daily-study-workspace [role="log"]{margin:1rem 0}.daily-study-workspace form button{margin:.25rem}
+.daily-new-day{border:1px solid var(--line);background:var(--soft);padding:1rem;border-radius:.75rem}
+#dailyConnections{margin:1rem 0}#dailyLegacyReflection{white-space:pre-wrap}#dailyStudyWorkspace :focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+@media(max-width:600px){#dailyVerseCard .daily-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.daily-inline-reading{max-height:24rem}.daily-study-workspace .word-row{gap:.5rem;padding:.7rem .35rem}}
+/* END SELA DAILY INLINE */

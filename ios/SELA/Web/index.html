@@ -7,7 +7,7 @@
   <meta name="description" content="A quiet place to read Scripture, highlight verses, and explore the original Greek, Hebrew and Aramaic.">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?reader=1.9.0">
+  <link rel="stylesheet" href="/styles.css?reader=1.10.0">
   <link rel="stylesheet" href="/reader-highlight-1.7.1-hf1.css">
   <title>SELA — Scripture, deeply understood</title>
 </head>
@@ -16,7 +16,7 @@
     <aside class="sidebar" id="sidebar">
       <div class="brand">
         <div class="brand-mark" aria-hidden="true"><span>✦</span></div>
-        <div><div class="brand-name">sela<span class="brand-dot">.</span></div><div class="brand-caption"><span data-i18n="SCRIPTURE &amp; STUDY">SCRIPTURE &amp; STUDY</span><span aria-hidden="true"> · </span><span class="brand-release" data-sela-release>v1.9.0</span></div></div>
+        <div><div class="brand-name">sela<span class="brand-dot">.</span></div><div class="brand-caption"><span data-i18n="SCRIPTURE &amp; STUDY">SCRIPTURE &amp; STUDY</span><span aria-hidden="true"> · </span><span class="brand-release" data-sela-release>v1.10.0</span></div></div>
       </div>
       <div class="sidebar-section-title"><span data-i18n="YOUR SPACE">YOUR SPACE</span></div>
       <nav class="side-links" aria-label="Main navigation" data-i18n-aria-label="Main navigation">
@@ -51,64 +51,25 @@
 <div id="guidedModeSwitch" class="guided-mode-switch hidden" role="group" aria-label="Study mode"><button id="modeDaily" type="button" class="active" aria-pressed="true">Verse of the Day</button><button id="modeGuided" type="button" aria-pressed="false">Guided Bible Study</button></div>
 <!-- BEGIN SELA DAILY -->
         <section id="dailyVerseCard" class="daily-card hidden" aria-labelledby="dailyTitle">
-          <div class="daily-top"><span id="dailyEyebrow" class="daily-eyebrow">Verse of the day</span><time id="dailyDate"></time><button type="button" id="dailyClose" class="daily-close" title="Close verse of the day" aria-label="Close verse of the day" aria-controls="dailyVerseCard"><span aria-hidden="true">×</span></button></div>
-          <p id="dailySubtitle" class="daily-subtitle">A daily path of spiritual growth</p>
+          <div class="daily-top"><span id="dailyEyebrow" class="daily-eyebrow">Verse of the day</span><time id="dailyDate"></time><button type="button" id="dailyClose" class="daily-close" aria-label="Close verse of the day" aria-controls="dailyVerseCard"><span aria-hidden="true">×</span></button></div>
+          <p id="dailySubtitle" class="daily-subtitle">A fresh passage for spiritual growth</p>
           <div class="daily-plan-line"><span id="dailyProgress"></span><span id="dailyTheme"></span></div>
-          <h2 id="dailyTitle" tabindex="-1"></h2>
-          <p id="dailyReference" class="daily-reference"></p>
-          <p id="dailyVerseText" class="daily-verse" aria-live="polite"></p>
-          <div id="dailyCredit" class="source-credit daily-credit"></div>
+          <h2 id="dailyTitle" tabindex="-1"></h2><p id="dailyReference" class="daily-reference"></p>
+          <p id="dailyVerseText" class="daily-verse" aria-live="polite"></p><div id="dailyCredit" class="source-credit"></div>
           <button id="dailyRetry" type="button" class="daily-text-button hidden" data-daily-label="Try again">Try again</button>
+          <div id="dailyNewDay" class="daily-new-day hidden" role="status"><p id="dailyNewDayText"></p><button id="dailyNewDayOpen" type="button" class="daily-secondary" data-daily-label="Open today’s verse">Open today’s verse</button></div>
           <div class="daily-actions"><button id="dailyStart" type="button" class="primary-btn">Begin daily study</button><button id="dailyExpand" type="button" class="daily-text-button" aria-expanded="false" aria-controls="dailyDetails" data-daily-label="Show today’s prompt">Show today’s prompt</button><button id="dailyLater" type="button" class="daily-text-button" data-daily-label="Later today">Later today</button></div>
-          <div class="daily-actions"><button id="dailyResume" type="button" class="daily-secondary hidden" data-daily-label="Resume where I left off">Resume where I left off</button><button id="dailyJournalOpen" type="button" class="daily-secondary" data-daily-label="Study journal">Study journal</button></div>
-          <p id="dailyEntryDates" class="daily-small"></p>
-          <section id="dailyJournal" class="daily-history hidden" aria-labelledby="dailyJournalTitle">
-            <div class="journal-heading"><h2 id="dailyJournalTitle">Study journal</h2><button type="button" id="dailyJournalClose" class="daily-text-button" data-daily-label="Close journal">Close journal</button></div>
-            <p id="dailyJournalNote" class="daily-small"></p>
-            <label class="daily-field-label" for="dailyJournalCycle" data-daily-label="Study cycle">Study cycle</label><select id="dailyJournalCycle" class="journal-cycle"></select>
-            <div id="dailyJournalList"></div><div id="dailyLegacyNotes"></div>
-          </section>
-          <div id="dailyDetails" class="daily-details">
-            <nav id="dailySteps" class="daily-steps" aria-label="Daily study steps"></nav>
-            <p id="dailyStepStatus" class="daily-step-status" aria-live="polite"></p>
-            <div data-daily-stage="0" class="daily-stage">
-              <p class="daily-coaching" data-daily-label="Read slowly. What does the verse actually say? Notice the speaker, repeated words and the surrounding passage."></p>
-              <div class="daily-block"><h3 data-daily-label="Build on what you learned">Build on what you learned</h3><p id="dailyBridge"></p><div id="dailyPrevious"></div></div>
-              <div class="daily-actions"><button type="button" class="daily-secondary" data-daily-open="context" data-daily-label="Read in context">Read in context</button></div>
-            </div>
-            <div data-daily-stage="1" class="daily-stage hidden">
-              <h3 data-daily-label="Explore the original words"></h3>
-              <p class="daily-coaching" data-daily-label="Choose one Greek, Hebrew or Aramaic word. Compare its meaning with its use in this sentence; a dictionary gloss alone does not determine the verse’s meaning."></p>
-              <button type="button" class="daily-secondary" data-daily-tool="study" data-daily-label="Explore the original words"></button>
-            </div>
-            <div data-daily-stage="2" class="daily-stage hidden">
-              <h3 data-daily-label="Understand the author’s message"></h3>
-              <p class="daily-coaching" data-daily-label="Read the historical and literary context. What was the author communicating to the first readers? Explore the linked passages before applying the verse."></p>
-              <button type="button" class="daily-secondary" data-daily-tool="meaning" data-daily-label="Open meaning &amp; context"></button>
-              <p class="daily-coaching daily-small" data-daily-label="Generate a verse study there if you want a fuller explanation."></p>
-              <div class="daily-block"><h3 data-daily-label="Explore the connections">Explore the connections</h3><div id="dailyLinks" class="daily-links"></div></div>
-            </div>
-            <div data-daily-stage="3" class="daily-stage hidden">
-              <h3 data-daily-label="Reflect">Reflect</h3><p id="dailyQuestion" class="daily-coaching"></p>
-              <label class="daily-field-label" for="dailyReflection" data-daily-label="Your reflection"></label>
-              <textarea id="dailyReflection" class="daily-journal" rows="5"></textarea>
-              <p id="dailyLegacyReflection" class="daily-small journal-writing hidden"></p>
-              <p class="daily-small" data-daily-label="Saved on this device"></p>
-            </div>
-            <div data-daily-stage="4" class="daily-stage hidden">
-              <h3 data-daily-label="Practice today">Practice today</h3><p id="dailyPractice" class="daily-coaching"></p>
-              <label class="daily-field-label" for="dailyIntention" data-daily-label="My next step"></label>
-              <textarea id="dailyIntention" class="daily-journal" rows="3"></textarea>
-              <button id="dailySuggest" type="button" class="daily-text-button" data-daily-label="Use today’s suggestion"></button>
-              <p class="daily-small" data-daily-label="Saved on this device"></p>
-            </div>
-            <div class="daily-actions"><button id="dailyBack" type="button" class="daily-secondary" data-daily-label="Back">Back</button><button id="dailyNext" type="button" class="primary-btn">Continue</button><button id="dailyComplete" type="button" class="primary-btn hidden">Finish today’s study</button></div>
-            <p id="dailySaveStatus" class="daily-small" role="status" aria-live="polite"></p>
-            <p class="daily-small" data-daily-label="You can revisit each step. Your place and practice plan are saved on this device."></p>
-            <div id="dailyThemePath" class="daily-theme-path" role="list" aria-label="Weekly themes"></div>
-            <label class="daily-preference"><input type="checkbox" id="dailyPromptToggle" checked><span data-daily-label="Open this prompt each day">Open this prompt each day</span></label>
+          <div class="daily-actions"><button id="dailyResume" type="button" class="daily-secondary hidden">Open today’s verse</button><button id="dailyJournalOpen" type="button" class="daily-secondary" data-daily-label="Study journal">Study journal</button></div><p id="dailyEntryDates" class="daily-small"></p>
+          <section id="dailyJournal" class="daily-history hidden" aria-labelledby="dailyJournalTitle"><div class="journal-heading"><h2 id="dailyJournalTitle">Study journal</h2><button type="button" id="dailyJournalClose" class="daily-text-button" data-daily-label="Close journal">Close journal</button></div><p id="dailyJournalNote" class="daily-small"></p><label for="dailyJournalCycle" class="daily-field-label" data-daily-label="Journal view">Journal view</label><select id="dailyJournalCycle"></select><div id="dailyJournalList"></div><div id="dailyLegacyNotes"></div></section>
+          <div id="dailyDetails" class="daily-details"><nav id="dailySteps" class="daily-steps" aria-label="Daily study steps"></nav><p id="dailyStepStatus" class="daily-step-status" aria-live="polite"></p>
+            <div id="dailyStudyWorkspace" class="daily-study-workspace"></div>
+            <details id="dailyConnections"><summary data-daily-label="Explore the connections">Explore the connections</summary><div id="dailyLinks" class="daily-links"></div></details>
+            <section id="dailyReflectionStage" class="daily-stage hidden" data-daily-stage="3"><h3 data-daily-label="Reflect & Practice">Reflect & Practice</h3><p id="dailyQuestion" class="daily-coaching"></p><label for="dailyReflection" class="daily-field-label" data-daily-label="Your reflection and response">Your reflection and response</label><textarea id="dailyReflection" class="daily-journal" rows="5"></textarea><p id="dailyLegacyReflection" class="journal-writing hidden"></p><p class="daily-small" data-daily-label="Your reflection is optional. You can revisit this study."></p></section>
+            <div class="daily-actions"><button id="dailyBack" type="button" class="daily-secondary" data-daily-label="Back">Back</button><button id="dailyNext" type="button" class="primary-btn">Continue</button><button id="dailyComplete" type="button" class="primary-btn hidden">Finish today’s study</button></div><p id="dailySaveStatus" class="daily-small" role="status"></p>
+            <p class="daily-small" data-daily-label="Your daily verse stays the same throughout the day."></p><label class="daily-preference"><input type="checkbox" id="dailyPromptToggle" checked><span data-daily-label="Open this prompt each day">Open this prompt each day</span></label>
           </div>
         </section>
+
 <!-- END SELA DAILY -->
         <section id="guidedStudyCard" class="daily-card guided-card hidden" aria-labelledby="guidedHeading"><div class="guided-top"><h2 id="guidedHeading">Guided Bible Study</h2><button type="button" id="guidedClose" class="daily-close" aria-label="Close guided study">×</button></div><div id="guidedBody" aria-live="polite"></div></section>
         <section class="reading-header">
@@ -184,6 +145,6 @@
   <div id="mobileBackdrop" class="mobile-backdrop hidden"></div>
   <nav class="mobile-nav" aria-label="Mobile navigation" data-i18n-aria-label="Mobile navigation"><button id="mobileRead" class="active"><span data-icon="book-open"></span><span><span data-i18n="Read">Read</span></span></button><button id="mobileSearch"><span data-icon="search"></span><span><span data-i18n="Search">Search</span></span></button><button id="mobileSaved"><span data-icon="bookmark"></span><span><span data-i18n="Saved">Saved</span></span></button><button id="mobileStudy"><span data-icon="sparkles"></span><span><span data-i18n="Study">Study</span></span></button></nav>
   <div class="toast hidden" id="toast" role="status"></div>
-  <script type="module" src="/app.js?reader=1.9.0"></script>
+  <script type="module" src="/app.js?reader=1.10.0"></script>
 </body>
 </html>
