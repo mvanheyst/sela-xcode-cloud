@@ -1,6 +1,6 @@
 import {requestJSON,copyText} from './api-client.js';
 // BEGIN SELA RELEASE
-const SELA_RELEASE={"version":"1.8.1","release":"sela-1.8.1-unified-study-types"};
+const SELA_RELEASE={"version":"1.9.0","release":"sela-1.9.0-combined-meaning-context"};
 // END SELA RELEASE
 const BOOK_NAMES_RO={"Genesis": "Geneza", "Exodus": "Exodul", "Leviticus": "Leviticul", "Numbers": "Numeri", "Deuteronomy": "Deuteronomul", "Joshua": "Iosua", "Judges": "Judecători", "Ruth": "Rut", "1 Samuel": "1 Samuel", "2 Samuel": "2 Samuel", "1 Kings": "1 Împărați", "2 Kings": "2 Împărați", "1 Chronicles": "1 Cronici", "2 Chronicles": "2 Cronici", "Ezra": "Ezra", "Nehemiah": "Neemia", "Esther": "Estera", "Job": "Iov", "Psalms": "Psalmii", "Proverbs": "Proverbe", "Ecclesiastes": "Eclesiastul", "Song of Solomon": "Cântarea Cântărilor", "Isaiah": "Isaia", "Jeremiah": "Ieremia", "Lamentations": "Plângerile lui Ieremia", "Ezekiel": "Ezechiel", "Daniel": "Daniel", "Hosea": "Osea", "Joel": "Ioel", "Amos": "Amos", "Obadiah": "Obadia", "Jonah": "Iona", "Micah": "Mica", "Nahum": "Naum", "Habakkuk": "Habacuc", "Zephaniah": "Țefania", "Haggai": "Hagai", "Zechariah": "Zaharia", "Malachi": "Maleahi", "Matthew": "Matei", "Mark": "Marcu", "Luke": "Luca", "John": "Ioan", "Acts": "Faptele Apostolilor", "Romans": "Romani", "1 Corinthians": "1 Corinteni", "2 Corinthians": "2 Corinteni", "Galatians": "Galateni", "Ephesians": "Efeseni", "Philippians": "Filipeni", "Colossians": "Coloseni", "1 Thessalonians": "1 Tesaloniceni", "2 Thessalonians": "2 Tesaloniceni", "1 Timothy": "1 Timotei", "2 Timothy": "2 Timotei", "Titus": "Tit", "Philemon": "Filimon", "Hebrews": "Evrei", "James": "Iacov", "1 Peter": "1 Petru", "2 Peter": "2 Petru", "1 John": "1 Ioan", "2 John": "2 Ioan", "3 John": "3 Ioan", "Jude": "Iuda", "Revelation": "Apocalipsa"};
 const ROMANIAN={"SELA — Scripture, deeply understood": "SELA — Scriptura, înțeleasă în profunzime", "SCRIPTURE & STUDY": "SCRIPTURĂ ȘI STUDIU", "YOUR SPACE": "SPAȚIUL TĂU", "Read Scripture": "Citește Scriptura", "Highlights & notes": "Evidențieri și notițe", "Search the Bible": "Caută în Biblie", "THE BIBLE": "BIBLIA", "A deeper kind of reading": "O lectură mai profundă", "Original words. Timeless context.": "Cuvinte originale. Context pentru toate timpurile.", "A QUIET MOMENT WITH THE WORD": "UN MOMENT DE LINIȘTE CU SCRIPTURA", "SCRIPTURE READING": "LECTURA SCRIPTURII", "The promise of His coming": "Promisiunea venirii Sale", "CH.": "CAP.", "Go beyond the translation": "Descoperă dincolo de traducere", "Tap any verse to uncover its original language, historical setting, and deeper meaning.": "Atinge un verset pentru a descoperi textul original, cadrul istoric și sensul său profund.", "THE WORD": "CUVÂNTUL", "Opening Scripture…": "Se deschide Scriptura…", "Read slowly. Discover deeply. Let the words dwell.": "Citește încet. Descoperă în profunzime. Lasă cuvintele să prindă rădăcini.", "YOUR COLLECTION": "COLECȚIA TA", "Saved": "Salvate", "Scripture": "Scriptura", "The verses that have spoken to you, gathered in one place.": "Versetele care ți-au vorbit, adunate într-un singur loc.", "EXPLORE THE WORD": "EXPLOREAZĂ SCRIPTURA", "Find a": "Găsește un", "passage": "pasaj", "Keyword searches use WEB. References like “2 Peter 3:10” open your selected reading translation.": "Căutarea folosește versiunea selectată. Poți introduce o trimitere precum „Ioan 3:16”.", "Search": "Caută", "Try: John 3:16 · Psalm 23 · covenant · peace": "Încearcă: Ioan 3:16 · Psalmii 23 · legământ · pace", "DIG DEEPER": "APROFUNDEAZĂ", "Verse": "Studiul", "study": "versetului", "Every word has a story.": "Fiecare cuvânt are o poveste.", "Select a verse in the reading pane to see the original Greek, Hebrew or Aramaic, word meanings, and historical context.": "Selectează un verset pentru a vedea textul original grecesc, ebraic sau aramaic, sensurile cuvintelor și contextul istoric.", "01   Read": "01   Citește", "02   Select": "02   Selectează", "03   Discover": "03   Descoperă", "MARK THIS VERSE": "EVIDENȚIAZĂ VERSETUL", "Copy": "Copiază", "Original text": "Textul original", "Meaning & context": "Sens și context", "My notes": "Notițele mele", "Greek original": "Originalul grecesc", "Hebrew original": "Originalul ebraic", "Aramaic original": "Originalul aramaic", "Hebrew / Aramaic original": "Originalul ebraic / aramaic", "Loading original text…": "Se încarcă textul original…", "Personal reflection": "Reflecție personală", "Your thoughts are saved privately in this browser.": "Gândurile tale sunt salvate doar pe acest dispozitiv.", "Notes save automatically.": "Notițele se salvează automat.", "Word study uses Greek/Hebrew/Aramaic sources. AI commentary uses WEB and those sources, independently of your reading translation.": "Analiza folosește textul original grecesc, ebraic sau aramaic. Glosările și studiul sunt generate direct în română; textul NTR nu este trimis serviciului AI.", "Read": "Citește", "Study": "Studiu", "Find a book…": "Găsește o carte…", "Filter Bible books": "Filtrează cărțile Bibliei", "Bible books": "Cărțile Bibliei", "Main navigation": "Navigare principală", "Mobile navigation": "Navigare mobilă", "Open menu": "Deschide meniul", "Search Bible": "Caută în Biblie", "Change text size": "Schimbă mărimea textului", "Previous chapter": "Capitolul anterior", "Next chapter": "Capitolul următor", "Book": "Cartea", "Chapter": "Capitolul", "Bible translation": "Traducerea Bibliei", "Search Scripture": "Caută în Scriptură", "Search for a word or reference…": "Caută un cuvânt sau o trimitere…", "What is God teaching you through this verse? Write a reflection, question, or prayer…": "Ce te învață Dumnezeu prin acest verset? Scrie o reflecție, o întrebare sau o rugăciune…", "No books found.": "Nu s-au găsit cărți.", "OLD TESTAMENT": "VECHIUL TESTAMENT", "NEW TESTAMENT": "NOUL TESTAMENT", "Read • reflect • understand": "Citește • reflectează • înțelege", "No verses available for this chapter.": "Nu sunt disponibile versete pentru acest capitol.", "Study this verse": "Studiază acest verset", "Your collection begins with a single verse.": "Colecția ta începe cu un singur verset.", "Highlight or write a note while you read.": "Evidențiază un verset sau scrie o notiță în timp ce citești.", "Tap to open this passage.": "Atinge pentru a deschide pasajul.", "Verse not available in this passage preview": "Versetul nu este disponibil în acest pasaj.", "Loading original text and word definitions…": "Se încarcă textul original și sensurile cuvintelor…", "Original-language data is currently unavailable.": "Datele textului original nu sunt disponibile acum.", "Please check your connection and retry by reselecting the verse.": "Verifică conexiunea și selectează din nou versetul.", "Lexical gloss unavailable": "Glosare lexicală indisponibilă", "parts:": "componente:", "Tap any word for its lexicon details.": "Atinge un cuvânt pentru detalii lexicale.", "No morphological tags were returned for this verse.": "Sursa nu a furnizat analiza morfologică pentru acest verset.", "Text and lexical data:": "Text și date lexicale:", "Different manuscript editions may have variant readings.": "Edițiile manuscriselor pot avea variante textuale.", "A full lexicon definition is unavailable for this token.": "Definiția lexicală completă nu este disponibilă pentru acest cuvânt.", "Not available": "Indisponibil", "Explore the original meaning": "Explorează sensul original", "Add AI-powered historical context": "Adaugă context istoric cu AI", "Generate a careful explanation of this verse, including literal translation, literary and first-century context, different interpretations, and cross-references.": "Generează în română explicația versetului, traducerea literală din original, contextul literar și istoric, interpretări și trimiteri biblice.", "The word-by-word original text is available from the Scripture source. To generate in-depth context for any passage, add your OpenAI API key to the server environment.": "Textul original este disponibil din sursa biblică. Glosările românești și explicațiile necesită activarea serviciului AI pe server.", "Generate verse study": "Generează studiul versetului", "See README.md for optional AI setup.": "Activează serviciul de studiu pe server.", "Included example commentary · not an AI-generated manuscript analysis": "Comentariu exemplificativ inclus", "AI-generated study · verify interpretive claims with trusted commentaries.": "Studiu generat cu AI · verifică interpretările în comentarii de încredere.", "A direct translation": "O traducere literală din original", "What the author is saying": "Ce spune autorul", "Key expressions": "Expresii-cheie", "Historical setting": "Cadrul istoric", "Literary context": "Contextul literar", "Interpretations & nuances": "Interpretări și nuanțe", "Connected Scripture": "Trimiteri biblice", "Reflect & apply": "Reflectează și aplică", "Textual / translation notes": "Observații textuale și de traducere", "Regenerate explanation": "Regenerează explicația", "Generate fuller explanation": "Generează o explicație detaliată", "Lexicon glosses are not automatically a complete contextual translation. AI commentary may contain mistakes and should be checked against the text and reputable biblical scholarship.": "Glosările lexicale nu reprezintă automat o traducere contextuală completă. Comentariul AI poate conține erori; verifică-l în text și în lucrări biblice de încredere.", "Add an API key on the server to enable AI studies": "Activează serviciul AI pe server pentru studii.", "Creating study…": "Se generează studiul…", "Study ready": "Studiul este gata", "Try again": "Reîncearcă", "Enter a reference or a word": "Introdu o trimitere sau un cuvânt", "Searching Scripture…": "Se caută în Scriptură…", "matching verses in": "versete găsite în", "(showing first results)": "(primele rezultate)", "No verses found. Try another phrase.": "Nu s-au găsit versete. Încearcă altă expresie.", "Unknown": "Necunoscut", "Open verse": "Deschide versetul", "Highlight removed": "Evidențiere eliminată", "Verse highlighted": "Verset evidențiat", "Verse copied": "Verset copiat", "Clipboard requires a secure connection": "Copierea necesită o conexiune securizată", "Saved on this device ✓": "Salvat pe acest dispozitiv ✓", "Select a verse to begin studying": "Selectează un verset pentru a începe studiul", "Browser storage is unavailable": "Stocarea locală nu este disponibilă", "Study unavailable": "Studiul nu este disponibil", "Unable to load": "Nu se poate încărca", "Please try again or choose another translation.": "Reîncearcă sau alege altă traducere.", "Verse text:": "Mărimea textului:", "unavailable": "indisponibil", "An error occurred. Check your connection and try again.": "Serviciul nu este disponibil momentan. Verifică conexiunea și reîncearcă.", "The study server took too long to respond. Please try again.": "Serverul de studiu nu a răspuns la timp. Reîncearcă.", "Highlight color": "Culoarea evidențierii", "Remove highlight": "Elimină evidențierea", "Honey": "Auriu", "Sage": "Verde", "Lavender": "Lavandă", "Rose": "Roz", "Close study": "Închide studiul", "Dismiss": "Închide", "Search by reference or keyword": "Caută după trimitere sau cuvânt", "Search uses the selected translation. References such as “John 3:16” open that passage.": "Căutarea folosește versiunea selectată. O trimitere precum „Ioan 3:16” deschide pasajul.", "Dismiss tip": "Închide sugestia", "Verse, reference, or phrase…": "Verset, trimitere sau expresie…", "Verse study panel": "Panoul de studiu al versetului", "Highlight colors": "Culorile evidențierii", "Highlight gold": "Evidențiază cu auriu", "Gold": "Auriu", "Highlight green": "Evidențiază cu verde", "Green": "Verde", "Highlight lavender": "Evidențiază cu lavandă", "Highlight pink": "Evidențiază cu roz", "Pink": "Roz", "Copy verse": "Copiază versetul", "Study sections": "Secțiunile studiului", "Source": "Sursa"};
@@ -598,25 +598,26 @@ function selectToken(index) {
   detail.classList.remove('hidden');button.setAttribute('aria-expanded','true');state.selectedToken=index;renderWordEnhancement(index);
   button.scrollIntoView?.({behavior:'auto',block:'nearest'});
 }
-function block(title, content) {return `<div class="study-block"><h4>${escapeHTML(title)}</h4><p>${escapeHTML(content||t('Not available'))}</p></div>`;}
+function block(title, content, extra='') {return `<div class="study-block"><h4>${escapeHTML(title)}</h4><p>${escapeHTML(content||t('Not available'))}</p>${extra}</div>`;}
 function renderMeaning() {
   const ref=refKey(),key=studyKey(ref),cached=state.studies[key]; const study=(cached&&(uiLanguage()==='en'||cached.language==='ro')?cached:null) || (uiLanguage()==='en'?PREVIEW_COMMENTARY[ref]:null);
   if (!study) {
-    $('meaningContent').innerHTML=`<div class="ai-cta"><strong>${state.aiEnabled?t('Explore the original meaning'):t('Add AI-powered historical context')}</strong><p>${state.aiEnabled?t(isPassage()?'Study the full selected passage, including its original wording and surrounding context.':'Generate a careful explanation of this verse, including literal translation, literary and first-century context, different interpretations, and cross-references.'):t('The word-by-word original text is available from the Scripture source. To generate in-depth context for any passage, add your OpenAI API key to the server environment.')}</p>${state.aiEnabled?`<button class="primary-btn" id="generateStudy">✦ &nbsp; ${t('Generate verse study')}</button>`:`<span class="source-label">${t('See README.md for optional AI setup.')}</span>`}</div>`;
+    $('meaningContent').innerHTML=`<div class="ai-cta"><strong>${state.aiEnabled?t('Explore the original meaning'):t('Add AI-powered historical context')}</strong><p>${state.aiEnabled?t(state.combinedStudy?.enabled?'Study the selected passage, then add sourced background and connections where relevant.':isPassage()?'Study the full selected passage, including its original wording and surrounding context.':'Generate a careful explanation of this verse, including literal translation, literary and first-century context, different interpretations, and cross-references.'):t('The word-by-word original text is available from the Scripture source. To generate in-depth context for any passage, add your OpenAI API key to the server environment.')}</p>${state.aiEnabled?`<button class="primary-btn" id="generateStudy">✦ &nbsp; ${t('Generate verse study')}</button>`:`<span class="source-label">${t('See README.md for optional AI setup.')}</span>`}</div>`;
     return;
   }
   let html='';
   if(uiLanguage()==='en'&&PREVIEW_COMMENTARY[ref] && !state.studies[key]) html=`<div class="source-label">${t('Included example commentary · not an AI-generated manuscript analysis')}</div>`;
   if(state.studies[key]) html=`<div class="source-label">${t('AI-generated study · verify interpretive claims with trusted commentaries.')}</div>`;
+  html+=combinedSlots(study,'Progress');
   html+=block(t('A direct translation'),study.literalTranslation)+block(t('What the author is saying'),study.overview);
   if(study.keyPhrases?.length){html+=`<div class="study-block"><h4>${t('Key expressions')}</h4>`;for(const p of study.keyPhrases){html+=`<div class="phrase-card"><strong>${escapeHTML(p.original)}</strong><small>${escapeHTML(p.transliteration)}</small><p><b>${escapeHTML(p.meaning)}</b> — ${escapeHTML(p.significance)}</p></div>`;}html+='</div>';}
-  html+=block(t('Historical setting'),study.historicalContext)+block(t('Literary context'),study.literaryContext);
+  html+=block(t('Historical setting'),study.historicalContext,combinedSlots(study,'Historical'))+block(t('Literary context'),study.literaryContext);
   if(study.interpretations?.length)html+=`<div class="study-block"><h4>${t('Interpretations & nuances')}</h4><ul>${study.interpretations.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ul></div>`;
-  if(study.crossReferences?.length)html+=`<div class="study-block"><h4>${t('Connected Scripture')}</h4>${study.crossReferences.map(x=>`<button class="crossref" data-ref="${escapeHTML(x.reference)}"><strong>${escapeHTML(displayRef(x.reference))} →</strong><p>${escapeHTML(x.connection)}</p></button>`).join('')}</div>`;
+  if(study.crossReferences?.length||combinedSlots(study,'Connections'))html+=`<div class="study-block"><h4>${t('Connected Scripture')}</h4>${(study.crossReferences||[]).map(x=>`<button class="crossref" data-ref="${escapeHTML(x.reference)}"><strong>${escapeHTML(displayRef(x.reference))} →</strong><p>${escapeHTML(x.connection)}</p></button>`).join('')}${combinedSlots(study,'Connections')}</div>`;
   html+=block(t('Reflect & apply'),study.application)+block(t('Textual / translation notes'),study.textualNotes);
   if(state.aiEnabled)html+=`<button id="generateStudy" class="primary-btn"><span>✧</span> ${state.studies[key]?t('Regenerate explanation'):t('Generate fuller explanation')}</button>`;
   html+=`<p class="ai-disclaimer">${t('Lexicon glosses are not automatically a complete contextual translation. AI commentary may contain mistakes and should be checked against the text and reputable biblical scholarship.')}</p>`;
-  $('meaningContent').innerHTML=html;mountPassageChat(study);mountScriptureBackground(study);
+  $('meaningContent').innerHTML=html;mountPassageChat(study);if(state.combinedStudy?.enabled)renderCombinedStudy(study);else mountScriptureBackground(study);
 }
 let studyGeneration=0;const studyGenerations=new Map();
 async function generateStudy() {
@@ -635,7 +636,7 @@ async function generateStudy() {
     if(passage&&data.reference!==ref)throw new Error(t('Update the study server to generate passage studies.'));
     if(generation!==studyGenerations.get(key))return;
     state.studies[key]=data;saveJSON('sela.studies',state.studies);
-    if(serial===state.studySerial)renderMeaning();
+    if(serial===state.studySerial){renderMeaning();if(state.combinedStudy?.enabled)void loadCombinedStudy();}
     toast(t('Study ready'));
   } catch(error){if(generation!==studyGenerations.get(key)||serial!==state.studySerial)return;toast(`${t('Study unavailable')}: ${errorText(error)}`);if(button){button.disabled=false;button.textContent=t('Try again');}}
 }
@@ -678,7 +679,7 @@ function bindEvents() {
   });
   document.querySelectorAll('.study-tab').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
   $('originalContent').addEventListener('click',e=>{if(e.target.closest('[data-word-cancel]')){wordRequest?.abort();return;}const explain=e.target.closest('[data-word-explain]');if(explain){void explainWord(Number(explain.dataset.wordExplain));return;}const part=e.target.closest('[data-part-token]');if(part){selectWordPart(Number(part.dataset.partToken),Number(part.dataset.partIndex));return;}const parent=e.target.closest('[data-part-context]');if(parent){selectToken(Number(parent.dataset.partContext));return;}const token=e.target.closest('[data-token]');if(token)selectToken(Number(token.dataset.token));});
-  $('meaningContent').addEventListener('click',e=>{if(e.target.closest('#generateStudy'))generateStudy();const ref=e.target.closest('[data-ref]');if(ref){const parsed=parseReference(ref.dataset.ref);if(parsed)navigate(parsed.book,parsed.chapter,parsed.verse,parsed.endVerse);}});
+  $('meaningContent').addEventListener('click',e=>{if(e.target.closest('#generateStudy')||e.target.closest('[data-combined-renew]'))generateStudy();if(e.target.closest('[data-combined-load]'))void loadCombinedStudy();if(e.target.closest('[data-combined-cancel]')){backgroundRequest?.abort();const session=backgroundSessions.get(backgroundIdentity());if(session){session.pending=false;session.cancelled=true;}renderCombinedStudy(state.studies[studyKey()]);}const ref=e.target.closest('[data-ref]');if(ref){const parsed=parseReference(ref.dataset.ref);if(parsed)navigate(parsed.book,parsed.chapter,parsed.verse,parsed.endVerse);}});
   $('noteInput').addEventListener('input',e=>{if(!state.selected)return;const ref=refKey();if(e.target.value.trim())state.notes[ref]=e.target.value;else delete state.notes[ref];saveJSON('sela.notes',state.notes);$('noteStatus').textContent=t('Saved on this device ✓');$('savedCount').textContent=new Set([...Object.keys(state.highlight),...Object.keys(state.notes)]).size;});
   $('savedList').addEventListener('click',e=>{const btn=e.target.closest('[data-ref]');const ref=btn&&parseReference(btn.dataset.ref);if(ref)navigate(ref.book,ref.chapter,ref.verse,ref.endVerse);});
   $('searchResults').addEventListener('click',e=>{const btn=e.target.closest('[data-ref]');const ref=btn&&parseReference(btn.dataset.ref);if(ref)navigate(ref.book,ref.chapter,ref.verse,ref.endVerse);});
@@ -764,11 +765,14 @@ function acceptRelease(status){
   }else releaseLive=false;
   state.contextualWords=status?.studyCapabilities?.contextualWords===true;
   state.passageChat=status?.studyCapabilities?.passageChat===true;
+  const priorCombined=state.combinedStudy;state.combinedStudy=status?.studyCapabilities?.combinedStudy;
+  if(priorCombined?.enabled!==state.combinedStudy?.enabled){backgroundRequest?.abort();backgroundSessions.clear();}
   const priorBackground=state.scriptureBackground;
   state.scriptureBackground=status?.studyCapabilities?.scriptureBackground;
   if(!state.scriptureBackground?.enabled||priorBackground?.sourceRevision!==state.scriptureBackground?.sourceRevision){backgroundRequest?.abort();backgroundSessions.clear();$('scriptureBackground')?.remove();}
   guidedCapability(status?.studyCapabilities?.guidedStudy);
   renderRelease();
+  if(priorCombined?.enabled!==state.combinedStudy?.enabled&&hasStudySelection())renderMeaning();
 }
 function cancelStudyInteractions(){
   wordRequest?.abort();wordRequest=null;chatRequest?.abort();chatRequest=null;backgroundRequest?.abort();backgroundRequest=null;
@@ -878,11 +882,15 @@ async function askPassage(){
   while(JSON.stringify(history).length>18000)history=history.slice(2);
   const controller=new AbortController();chatRequest?.abort();chatRequest=controller;session.pending=true;session.error='';
   const serial=state.studySerial,reference=refKey(),translation=state.translation;
-  const body={book:state.book,chapter:state.chapter,verse:state.selected,endVerse:selectionNumbers().at(-1),translation,study,question,history,...(session.related?{relatedReference:session.related}:{})};
+  const body={book:state.book,chapter:state.chapter,verse:state.selected,endVerse:selectionNumbers().at(-1),translation,study:state.combinedStudy?.enabled&&combinedData(study)?.combinedContext?{...coreStudy(study),backgroundStudy:combinedData(study)}:coreStudy(study),question,history,...(session.related?{relatedReference:session.related}:{})};
   mountChatAgain();
   try{
     const data=await api('/api/study-chat',{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify(body)});
     if(controller.signal.aborted||serial!==state.studySerial||id!==chatIdentity()||data.studyRevision!==study.studyRevision||data.reference!==reference||data.language!==(translation==='ntr'?'ro':'en'))return;
+    if(state.combinedStudy?.enabled&&data.backgroundContextStatus==='invalid-or-expired'){
+      const backgroundId=backgroundIdentity(study);delete combinedSaved[backgroundId];
+      backgroundSessions.set(backgroundId,{pending:false,data:null,unavailable:true});saveJSON('sela.studyBackground.v1',combinedSaved);renderCombinedStudy(study);
+    }
     session.messages.push({role:'user',content:question},{role:'assistant',content:data.paragraphs.map(p=>p.text).join('\n\n'),paragraphs:data.paragraphs,evidence:data.evidence});
     if(session.messages.length>20){session.messages.splice(0,2);session.saved=session.saved.filter(i=>i>=2).map(i=>i-2);}
     session.draft='';session.related='';
@@ -1498,6 +1506,7 @@ function openAbout(){
 const backgroundSessions=new Map();let backgroundRequest=null;
 function backgroundIdentity(study=state.studies[studyKey()]){return study?.studyRevision?`${studyKey()}:${study.studyRevision}:${state.scriptureBackground?.sourceRevision}`:null;}
 function mountScriptureBackground(study){
+ if(state.combinedStudy?.enabled){renderCombinedStudy(study);return;}
  $('scriptureBackground')?.remove();
  if(!state.scriptureBackground?.enabled||!state.aiEnabled||study!==state.studies[studyKey()]||!study?.chatContext)return;
  const id=backgroundIdentity(study),session=backgroundSessions.get(id);
@@ -1543,6 +1552,83 @@ async function loadScriptureBackground(){
  }catch{if(!controller.signal.aborted&&id===backgroundIdentity())session.unavailable=true;}
  finally{session.pending=false;if(backgroundRequest===controller)backgroundRequest=null;if(id===backgroundIdentity())mountScriptureBackground(study);}
 }
+// BEGIN SELA COMBINED STUDY
+Object.assign(ROMANIAN,{
+ 'Study ready. Adding sourced background and connections…':'Studiul este gata. Se adaugă context și conexiuni documentate…',
+ 'Background the audience understood':'Contextul cunoscut de publicul inițial',
+ 'Supporting historical writings':'Scrieri istorice relevante',
+ 'Deeper Scripture connections':'Conexiuni biblice aprofundate',
+ 'Add background and connections':'Adaugă context și conexiuni',
+ 'Retry background only':'Reîncearcă doar contextul suplimentar',
+ 'Background paused. Your study and conversation remain available.':'Contextul suplimentar a fost oprit. Studiul și conversația rămân disponibile.',
+ 'Additional background is temporarily unavailable. Your study and conversation remain available.':'Contextul suplimentar nu este disponibil momentan. Studiul și conversația rămân disponibile.',
+ 'Study the selected passage, then add sourced background and connections where relevant.':'Studiază pasajul selectat, apoi adaugă context și conexiuni documentate, acolo unde sunt relevante.',
+ 'Your saved study remains available. Regenerate its explanation to renew access to additional sources.':'Studiul salvat rămâne disponibil. Regenerează explicația pentru a reînnoi accesul la sursele suplimentare.',
+ 'Biblical connection':'Conexiune biblică'
+});
+function coreStudy(study){const {backgroundStudy,...core}=study;return core;}
+const combinedStored=savedJSON('sela.studyBackground.v1',{});
+const combinedSaved=combinedStored&&typeof combinedStored==='object'&&!Array.isArray(combinedStored)?combinedStored:{};
+function combinedData(study){
+ if(!state.combinedStudy?.enabled)return null;
+ const data=backgroundSessions.get(backgroundIdentity(study))?.data||combinedSaved[backgroundIdentity(study)];
+ return data&&data.studyRevision===study?.studyRevision&&data.reference===refKey()&&data.language===uiLanguage()&&
+  data.sourceRevision===state.scriptureBackground?.sourceRevision&&Array.isArray(data.connections)&&Array.isArray(data.evidence)&&
+  data.evidence.every(s=>s&&typeof s.id==='string'&&typeof s.text==='string')&&
+  data.connections.every(c=>c&&['title','background','significance','christianConnection'].every(k=>typeof c[k]==='string')&&['selectedSourceIds','backgroundSourceIds'].every(k=>Array.isArray(c[k])&&c[k].every(id=>data.evidence.some(s=>s.id===id))))?data:null;
+}
+function combinedSlots(study,slot){
+ return state.combinedStudy?.enabled&&study===state.studies[studyKey()]&&study?.chatContext?`<div id="combined${slot}" class="combined-study-${slot.toLowerCase()}"></div>`:'';
+}
+function renderCombinedStudy(study){
+ if(!state.combinedStudy?.enabled||study!==state.studies[studyKey()])return;
+ const progress=$('combinedProgress'),history=$('combinedHistorical'),scripture=$('combinedConnections');if(!progress)return;
+ const session=backgroundSessions.get(backgroundIdentity(study)),data=combinedData(study);
+ let message='',action='';
+ if(session?.pending){message=t('Study ready. Adding sourced background and connections…');action=`<button type="button" class="daily-text-button" data-combined-cancel>${t('Cancel')}</button>`;}
+ else if(session?.renew){message=t('Your saved study remains available. Regenerate its explanation to renew access to additional sources.');action=`<button type="button" class="secondary-btn" data-combined-renew>${t('Regenerate explanation')}</button>`;}
+ else if(session?.unavailable){message=t('Additional background is temporarily unavailable. Your study and conversation remain available.');action=`<button type="button" class="secondary-btn" data-combined-load>${t('Retry background only')}</button>`;}
+ else if(session?.cancelled){message=t('Background paused. Your study and conversation remain available.');action=`<button type="button" class="secondary-btn" data-combined-load>${t('Retry background only')}</button>`;}
+ else if(!data&&study.chatContext&&state.aiEnabled){action=`<button type="button" class="secondary-btn" data-combined-load>${t('Add background and connections')}</button>`;}
+ progress.innerHTML=`${message?`<p role="status" aria-live="polite">${escapeHTML(message)}</p>`:''}${action}`;
+ if(history)history.innerHTML=data?.connections.length?`<details class="combined-study-detail"><summary>${t('Background the audience understood')}</summary>${data.connections.map(c=>`<article><h5>${escapeHTML(c.title)}</h5><p>${escapeHTML(c.background)}</p><h5>${t('Why it matters here')}</h5><p>${escapeHTML(c.significance)}</p>${backgroundEvidence(data.evidence.filter(s=>s.kind==='scripture'&&[...c.selectedSourceIds,...c.backgroundSourceIds].includes(s.id)))}</article>`).join('')}</details>`:'';
+ const cited=new Set((data?.connections||[]).flatMap(c=>[...c.selectedSourceIds,...c.backgroundSourceIds]));
+ const historic=data?.connections.length?data.evidence.filter(s=>s.kind==='historical'&&cited.has(s.id)):[];
+ if(history&&historic.length)history.innerHTML+=`<details class="combined-study-detail"><summary>${t('Supporting historical writings')}</summary>${backgroundEvidence(historic)}</details>`;
+ const biblical=data?.connections.filter(c=>c.backgroundSourceIds.some(id=>data.evidence.some(s=>s.id===id&&s.kind==='scripture')))||[];
+ if(scripture)scripture.innerHTML=biblical.length?`<details class="combined-study-detail"><summary>${t('Deeper Scripture connections')}</summary>${biblical.map(c=>`<article><h5>${escapeHTML(c.title)}</h5><p>${escapeHTML(c.christianConnection||c.significance)}</p>${backgroundEvidence(data.evidence.filter(s=>s.kind==='scripture'&&[...c.selectedSourceIds,...c.backgroundSourceIds].includes(s.id)))}</article>`).join('')}</details>`:'';
+ // Update only these additive slots: never recreate chat inputs, draft or focus.
+}
+async function loadCombinedStudy(){
+ const key=studyKey(),study=state.studies[key],id=backgroundIdentity(study);
+ if(!state.aiEnabled||!state.combinedStudy?.enabled||!study?.chatContext||!id||backgroundSessions.get(id)?.pending)return;
+ const prior=combinedData(study),session={pending:true,data:prior,unavailable:false,cancelled:false};
+ if(backgroundSessions.size>=40)backgroundSessions.delete(backgroundSessions.keys().next().value);
+ backgroundSessions.set(id,session);
+ const controller=new AbortController();backgroundRequest?.abort();backgroundRequest=controller;
+ const serial=state.studySerial,reference=refKey(),translation=state.translation;
+ renderCombinedStudy(study);
+ try{
+  if(!state.scriptureBackground?.enabled)throw Error('Background unavailable');
+  const data=await api('/api/scripture-background',{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,
+   body:JSON.stringify({book:state.book,chapter:state.chapter,verse:state.selected,endVerse:selectionNumbers().at(-1),translation,study:coreStudy(study)})});
+  if(controller.signal.aborted||serial!==state.studySerial||state.studies[key]!==study||id!==backgroundIdentity()||!state.combinedStudy?.enabled)return;
+  if(data.reference!==reference||data.language!==uiLanguage()||data.studyRevision!==study.studyRevision||data.sourceRevision!==state.scriptureBackground?.sourceRevision||!Array.isArray(data.connections)||!Array.isArray(data.evidence))throw Error('Mismatched background');
+  if(['complete','partial'].includes(data.state)&&typeof data.combinedContext==='string'){
+   session.data=data;combinedSaved[id]=data;
+   while(Object.keys(combinedSaved).length>20)delete combinedSaved[Object.keys(combinedSaved)[0]];
+   saveJSON('sela.studyBackground.v1',combinedSaved);
+   if(data.state==='partial')session.unavailable=true;
+  }else session.unavailable=true;
+ }catch(error){if(!controller.signal.aborted&&state.studies[key]===study&&id===backgroundIdentity()){session.unavailable=true;session.renew=error.status===409&&/Regenerate|expired study|Invalid study context/iu.test(error.message||'');}}
+ finally{
+  session.pending=false;if(controller.signal.aborted)session.cancelled=true;
+  if(backgroundRequest===controller)backgroundRequest=null;
+  if(serial===state.studySerial&&state.studies[key]===study&&id===backgroundIdentity())renderCombinedStudy(study);
+ }
+}
+// END SELA COMBINED STUDY
+
 // END SELA BACKGROUND AND ABOUT
 
 // BEGIN SELA GUIDED STUDY
